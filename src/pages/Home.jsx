@@ -38,7 +38,7 @@ const Home = () => {
         }
     }, [hash]);
 
-    // âœ… Form Modal State
+    // Form Modal State
     const [openForm, setOpenForm] = useState(false);
 
     const [formData, setFormData] = useState({
@@ -175,10 +175,11 @@ const Home = () => {
                             Premier Workforce Solutions
                         </span>
                         <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-tight text-white mb-6 drop-shadow-2xl">
-                            Transforming Business with <br />
-                            <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-300 to-accent-400">
-                                Strategic Talent
-                            </span>
+                            End-to-End Recruitment & <br />
+                            <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-300 to-brand-100">
+                                Workforce Solutions
+                            </span> <br />
+                            for Growing Businesses
                         </h1>
                     </motion.div>
 
@@ -188,8 +189,7 @@ const Home = () => {
                         transition={{ duration: 0.8, delay: 0.2 }}
                         className="text-lg md:text-xl text-slate-200 mb-10 leading-relaxed max-w-2xl font-light drop-shadow-md"
                     >
-                        We combine speed, compliance, and custom-engineered strategies to build your workforce ecosystem.
-                        From rapid startup scaling to enterprise governance.
+                        CLink HR helps organizations hire faster, manage workforce operations efficiently, and scale with confidence through a structured, technology-enabled delivery ecosystem.
                     </motion.p>
 
                     {/* Primary CTAs */}
@@ -202,12 +202,12 @@ const Home = () => {
                         <button className="group relative bg-brand-600 text-white px-8 py-4 rounded-full font-bold overflow-hidden transition-all hover:scale-105 shadow-xl hover:shadow-brand-500/50">
                             <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
                             <span className="relative flex items-center gap-3">
-                                Start Hiring Now <Rocket className="w-5 h-5 group-hover:rotate-12 transition-transform" />
+                                Hire Talent <Rocket className="w-5 h-5 group-hover:rotate-12 transition-transform" />
                             </span>
                         </button>
 
                         <button className="group bg-white/10 backdrop-blur-md text-white px-8 py-4 rounded-full font-bold border border-white/20 hover:bg-white hover:text-brand-900 transition-all hover:border-white shadow-lg">
-                            Book Strategy Call
+                            Talk to Our Team
                         </button>
                     </motion.div>
 
@@ -233,10 +233,10 @@ const Home = () => {
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
 
                         {[
-                            { title: "Recruitment Services", desc: "Permanent, contract, and executive search delivered with speed.", icon: <Users className="w-7 h-7" strokeWidth={1.5} /> },
-                            { title: "Payroll & HR Options", desc: "Payroll coordination and workforce compliance support.", icon: <FileText className="w-7 h-7" strokeWidth={1.5} /> },
-                            { title: "Business Solutions", desc: "Tailored for startups, growing companies, and enterprises.", icon: <Briefcase className="w-7 h-7" strokeWidth={1.5} /> },
-                            { title: "Pan-India Delivery", desc: "Multi-location support with strong execution capabilities.", icon: <Globe className="w-7 h-7" strokeWidth={1.5} /> },
+                            { title: "Recruitment Services", desc: "Permanent hiring, contract staffing, bulk hiring, and executive search delivered with speed and accountability.", icon: <Users className="w-7 h-7" strokeWidth={1.5} /> },
+                            { title: "Payroll & HR Services", desc: "Third-party payroll coordination, workforce compliance support, and HR operations management.", icon: <FileText className="w-7 h-7" strokeWidth={1.5} /> },
+                            { title: "Business-Focused Solutions", desc: "Hiring and workforce solutions designed for startups, growing companies, and large enterprises.", icon: <Briefcase className="w-7 h-7" strokeWidth={1.5} /> },
+                            { title: "Pan-India Delivery", desc: "Multi-location and distributed workforce support across India.", icon: <Globe className="w-7 h-7" strokeWidth={1.5} /> },
                         ].map((item, idx) => (
                             <motion.div
                                 key={idx}
@@ -271,10 +271,10 @@ const Home = () => {
                     <div className="text-center mb-16">
                         <span className="bg-brand-800 text-brand-200 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border border-brand-700">Why Us</span>
                         <h2 className="text-3xl sm:text-5xl font-extrabold mt-4">
-                            Why Companies Choose CLink HR
+                            Why Choose CLink HR
                         </h2>
                         <p className="text-brand-100 mt-4 max-w-3xl mx-auto text-lg font-light">
-                            We bring <span className="font-bold text-white">scale, structure, and accountability</span> to your workforce management.
+                            Organizations partner with CLink HR because we combine <span className="font-bold text-white">scale, structure, and accountability</span> under one trusted framework.
                         </p>
                     </div>
 
@@ -290,21 +290,25 @@ const Home = () => {
                             <motion.div
                                 key={idx}
                                 whileHover={{ scale: 1.02 }}
-                                className="flex items-center gap-4 bg-brand-800/50 border border-brand-700 p-6 rounded-2xl hover:bg-brand-700 hover:border-accent-500/50 transition-all duration-300"
+                                className="flex items-center gap-4 bg-brand-800/50 border border-brand-700 p-6 rounded-2xl hover:bg-brand-700 hover:border-brand-500/50 transition-all duration-300"
                             >
-                                <div className="w-12 h-12 rounded-full bg-brand-700 flex items-center justify-center text-accent-400 shadow-lg">
+                                <div className="w-12 h-12 rounded-full bg-brand-700 flex items-center justify-center text-brand-400 shadow-lg">
                                     {item.icon}
                                 </div>
                                 <p className="text-lg font-medium text-brand-50">{item.text}</p>
                             </motion.div>
                         ))}
-                        {/* Last Card is a stat or highlight */}
                         <motion.div
-                            whileHover={{ scale: 1.05 }}
-                            className="flex flex-col items-center justify-center bg-accent-500 p-6 rounded-2xl text-center shadow-2xl"
+                            whileHover={{ scale: 1.02 }}
+                            className="flex items-center gap-4 bg-brand-800/50 border border-brand-700 p-6 rounded-2xl hover:bg-brand-700 hover:border-brand-500/50 transition-all duration-300"
                         >
-                            <p className="text-3xl font-extrabold text-white mb-1">98%</p>
-                            <p className="text-accent-100 font-medium text-sm text-white/90">Client Retention Rate</p>
+                            <div className="w-12 h-12 rounded-full bg-brand-700 flex items-center justify-center text-brand-400 shadow-lg">
+                                <Briefcase className="w-6 h-6" strokeWidth={1.5} />
+                            </div>
+                            <div>
+                                <p className="text-lg font-bold text-brand-50">More than a Vendor</p>
+                                <p className="text-brand-200 text-sm">We build reliable workforce solutions.</p>
+                            </div>
                         </motion.div>
                     </div>
                 </div>
@@ -339,7 +343,7 @@ const Home = () => {
                                         Requirement Understanding
                                     </h4>
                                     <p className="text-slate-600 leading-relaxed">
-                                        We understand your hiring or workforce requirement in detailâ€”roles, timelines, scale, and expectations.
+                                        We understand your hiring or workforce requirement in detail—roles, timelines, scale, and expectations.
                                     </p>
                                 </div>
                             </div>
@@ -428,7 +432,6 @@ const Home = () => {
 
                         {/* Recruitment Services */}
                         <div className="relative">
-                            <div className="absolute -left-10 top-0 w-20 h-full border-l-2 border-dashed border-brand-100 hidden lg:block"></div>
                             <h4 className="text-2xl font-bold text-slate-900 mb-8 pl-4 flex items-center gap-3">
                                 <div className="w-2 h-8 bg-brand-600 rounded-full"></div>
                                 Recruitment Services
@@ -459,9 +462,9 @@ const Home = () => {
 
                         {/* Payroll & HR Services */}
                         <div className="relative">
-                            <div className="absolute -left-10 top-0 w-20 h-full border-l-2 border-dashed border-brand-100 hidden lg:block"></div>
+                            <div className="absolute -left-6 top-0 w-px h-full border-l-2 border-dashed border-brand-100 hidden lg:block"></div>
                             <h4 className="text-2xl font-bold text-slate-900 mb-8 pl-4 flex items-center gap-3">
-                                <div className="w-2 h-8 bg-accent-500 rounded-full"></div>
+                                <div className="w-2 h-8 bg-brand-600 rounded-full"></div>
                                 Payroll & HR Services
                             </h4>
 
@@ -474,9 +477,9 @@ const Home = () => {
                                     <motion.div
                                         key={i}
                                         whileHover={{ scale: 1.03 }}
-                                        className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg hover:border-accent-500 transition-all cursor-default flex items-center gap-4"
+                                        className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg hover:border-brand-500 transition-all cursor-default flex items-center gap-4"
                                     >
-                                        <div className="w-10 h-10 rounded-full bg-accent-50 flex items-center justify-center text-accent-600 font-bold shadow-sm">
+                                        <div className="w-10 h-10 rounded-full bg-brand-50 flex items-center justify-center text-brand-600 font-bold shadow-sm">
                                             <FileText className="w-6 h-6" strokeWidth={1.5} />
                                         </div>
                                         <p className="text-slate-800 font-semibold text-sm md:text-base">
@@ -488,17 +491,12 @@ const Home = () => {
                         </div>
                     </div>
 
-                </div>
+                    <div className="mt-16 text-center">
+                        <button className="bg-brand-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-brand-700 transition-all shadow-lg hover:-translate-y-1">
+                            Explore Our Services
+                        </button>
+                    </div>
 
-                {/* CTA */}
-                <div className="text-center mt-16">
-                    <a
-                        href="/services"
-                        className="inline-flex items-center justify-center bg-brand-600 text-white px-10 py-4 rounded-xl font-bold hover:bg-brand-700 transition-all shadow-xl hover:-translate-y-1"
-                    >
-                        Explore Our Services
-                        <span className="ml-2">â†’</span>
-                    </a>
                 </div>
             </section>
 
@@ -522,7 +520,7 @@ const Home = () => {
                             transition={{ delay: 0.1 }}
                             className="text-3xl md:text-5xl font-extrabold text-slate-900 mb-6"
                         >
-                            Solutions for Every Stage
+                            Solutions Designed for Business Growth
                         </motion.h3>
                         <motion.p
                             initial={{ opacity: 0, y: 10 }}
@@ -531,32 +529,32 @@ const Home = () => {
                             transition={{ delay: 0.2 }}
                             className="text-slate-600 text-lg leading-relaxed max-w-2xl mx-auto"
                         >
-                            Whether you are a startup looking for speed or an enterprise needing governance, our solutions adapt to your scale.
+                            Our solutions adapt as your business grows—without adding operational complexity.
                         </motion.p>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                         {[
                             {
-                                title: "Startup Hiring",
+                                title: "Startup Hiring Solutions",
                                 desc: "Agile, budget-friendly recruitment for rapid team building.",
                                 icon: <Rocket className="w-9 h-9 text-white" strokeWidth={1.5} />,
                                 color: "bg-blue-500"
                             },
                             {
-                                title: "Enterprise Hiring",
+                                title: "Enterprise Hiring Solutions",
                                 desc: "SLA-driven, compliance-ready hiring for large-scale operations.",
                                 icon: <Building2 className="w-9 h-9 text-white" strokeWidth={1.5} />,
                                 color: "bg-brand-500"
                             },
                             {
-                                title: "Multi-Location",
+                                title: "Multi-Location Solutions",
                                 desc: "Unified workforce management across multiple branches and cities.",
                                 icon: <Globe className="w-9 h-9 text-white" strokeWidth={1.5} />,
                                 color: "bg-purple-500"
                             },
                             {
-                                title: "Cost-Optimized",
+                                title: "Cost-Optimized HR",
                                 desc: "Strategic HR solutions designed to maximize ROI and efficiency.",
                                 icon: <Coins className="w-9 h-9 text-white" strokeWidth={1.5} />,
                                 color: "bg-green-500"
@@ -584,79 +582,31 @@ const Home = () => {
                         ))}
                     </div>
                 </div>
-            </section>
+            </section >
 
-            {/* SECTION 7: HR SOLUTIONS LIST (Dark Premium) */}
-            <section className="py-24 bg-slate-950 text-white relative overflow-hidden" >
-                {/* Background Decor */}
-                <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-900/10 rounded-full blur-3xl rounded-bl-none pointer-events-none" ></div>
-                <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-blue-900/10 rounded-full blur-3xl rounded-tr-none pointer-events-none"></div>
 
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-                    <div className="text-center mb-20">
-                        <h2 className="text-brand-500 font-bold tracking-widest uppercase text-sm mb-3">Comprehensive Capabilities</h2>
-                        <h3 className="text-3xl md:text-5xl font-bold text-white mb-6">Our HR Solutions</h3>
-                        <div className="w-24 h-1 bg-brand-600 mx-auto rounded-full"></div>
-                    </div>
-
-                    <div className="grid md:grid-cols-3 gap-10">
-                        {/* Service 1 */}
-                        <div className="p-8 rounded-3xl bg-slate-900 border border-slate-800 hover:border-brand-500/50 hover:bg-slate-800/50 transition-all duration-300 group">
-                            <div className="w-16 h-16 bg-slate-800 rounded-2xl flex items-center justify-center mb-6 ring-1 ring-slate-700 group-hover:ring-brand-500/50 group-hover:bg-brand-500/10 transition-all shadow-lg">
-                                <Users className="w-8 h-8 text-brand-400" strokeWidth={1.5} />
-                            </div>
-                            <h3 className="text-2xl md:text-3xl font-bold text-white mb-4 group-hover:text-brand-400 transition-colors">HR Services</h3>
-                            <p className="text-slate-400 leading-relaxed text-sm md:text-base">
-                                Full-spectrum HR outsourcing. From onboarding to exit management, we act as your dedicated HR partner, allowing you to focus on core business growth.
-                            </p>
-                        </div>
-
-                        {/* Service 2 */}
-                        <div className="p-8 rounded-3xl bg-slate-900 border border-slate-800 hover:border-brand-500/50 hover:bg-slate-800/50 transition-all duration-300 group">
-                            <div className="w-16 h-16 bg-slate-800 rounded-2xl flex items-center justify-center mb-6 ring-1 ring-slate-700 group-hover:ring-brand-500/50 group-hover:bg-brand-500/10 transition-all shadow-lg">
-                                <FileText className="w-8 h-8 text-brand-400" strokeWidth={1.5} />
-                            </div>
-                            <h3 className="text-2xl md:text-3xl font-bold text-white mb-4 group-hover:text-brand-400 transition-colors">Payroll Services</h3>
-                            <p className="text-slate-400 leading-relaxed text-sm md:text-base">
-                                Error-free, timely payroll processing. We handle salary structures, tax deductions, and payouts with precision, ensuring employee satisfaction.
-                            </p>
-                        </div>
-
-                        {/* Service 3 */}
-                        <div className="p-8 rounded-3xl bg-slate-900 border border-slate-800 hover:border-brand-500/50 hover:bg-slate-800/50 transition-all duration-300 group">
-                            <div className="w-16 h-16 bg-slate-800 rounded-2xl flex items-center justify-center mb-6 ring-1 ring-slate-700 group-hover:ring-brand-500/50 group-hover:bg-brand-500/10 transition-all shadow-lg">
-                                <CheckCircle className="w-8 h-8 text-brand-400" strokeWidth={1.5} />
-                            </div>
-                            <h3 className="text-2xl md:text-3xl font-bold text-white mb-4 group-hover:text-brand-400 transition-colors">Statutory Compliance</h3>
-                            <p className="text-slate-400 leading-relaxed text-sm md:text-base">
-                                Navigate complex labor laws effortlessly. We ensure 100% compliance with PF, ESIC, PT, and other statutory requirements to mitigate legal risks.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </section>
 
             {/* Industries We Serve Section */}
             <section className="py-24 bg-white relative overflow-hidden" >
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-16">
                         <span className="bg-brand-50 text-brand-600 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">Industries</span>
-                        <h3 className="text-3xl md:text-5xl font-extrabold text-slate-900 mt-4">Sectors We Empower</h3>
+                        <h3 className="text-3xl md:text-5xl font-extrabold text-slate-900 mt-4">Industries We Serve</h3>
                         <p className="mt-4 text-slate-600 max-w-2xl mx-auto text-lg">
-                            Tailored HR expertise for diverse industrial requirements.
+                            We support organizations across diverse industries.
                         </p>
                     </div>
 
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                         {[
-                            { name: 'Technology', icon: <Server className="w-9 h-9" strokeWidth={1.5} /> },
-                            { name: 'Healthcare', icon: <Activity className="w-9 h-9" strokeWidth={1.5} /> }, // Professional Icon
+                            { name: 'IT & Software', icon: <Server className="w-9 h-9" strokeWidth={1.5} /> },
                             { name: 'Manufacturing', icon: <Building2 className="w-9 h-9" strokeWidth={1.5} /> },
+                            { name: 'Healthcare', icon: <Activity className="w-9 h-9" strokeWidth={1.5} /> }, // Professional Icon
+                            { name: 'Retail & E-Commerce', icon: <ShoppingBag className="w-9 h-9" strokeWidth={1.5} /> },
+                            { name: 'Logistics & Supply Chain', icon: <Truck className="w-9 h-9" strokeWidth={1.5} /> },
                             { name: 'BFSI', icon: <BarChart className="w-9 h-9" strokeWidth={1.5} /> },
-                            { name: 'Retail', icon: <ShoppingBag className="w-9 h-9" strokeWidth={1.5} /> },
                             { name: 'Education', icon: <GraduationCap className="w-9 h-9" strokeWidth={1.5} /> },
-                            { name: 'Logistics', icon: <Truck className="w-9 h-9" strokeWidth={1.5} /> },
-                            { name: 'Media', icon: <Video className="w-9 h-9" strokeWidth={1.5} /> }
+                            { name: 'Startups', icon: <Rocket className="w-9 h-9" strokeWidth={1.5} /> }
                         ].map((industry, i) => (
                             <motion.div
                                 key={i}
@@ -666,10 +616,43 @@ const Home = () => {
                                 <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center mb-4 text-slate-400 group-hover:bg-brand-600 group-hover:text-white transition-all shadow-sm duration-300">
                                     {industry.icon}
                                 </div>
-                                <h4 className="text-lg font-bold text-slate-700 group-hover:text-slate-900 transition-colors">{industry.name}</h4>
+                                <h4 className="text-lg font-bold text-slate-700 group-hover:text-slate-900 transition-colors text-center">{industry.name}</h4>
                             </motion.div>
                         ))}
                     </div>
+                </div>
+            </section >
+
+            {/* NEW SECTION 8: PAN-INDIA PRESENCE */}
+            <section className="py-24 bg-brand-900 text-white relative overflow-hidden" >
+                {/* Decorative Background */}
+                <div className="absolute top-0 left-0 w-full h-full bg-[url('https://upload.wikimedia.org/wikipedia/commons/b/bb/India_High_Court_Regions_Map.svg')] bg-no-repeat bg-contain bg-right opacity-5 mix-blend-overlay" ></div>
+                <div className="max-w-7xl mx-auto px-4 relative z-10">
+                    <div className="text-center mb-16">
+                        <span className="bg-brand-800 text-brand-200 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border border-brand-700">Reach</span>
+                        <h2 className="text-3xl sm:text-5xl font-extrabold mt-4">
+                            Nationwide Reach. Centralized Control.
+                        </h2>
+                        <p className="text-brand-100 mt-4 max-w-3xl mx-auto text-lg font-light">
+                            CLink HR supports businesses across India with a delivery model built for multi-city and multi-state operations.
+                        </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                        <div className="p-8 bg-brand-800/50 rounded-2xl border border-brand-700">
+                            <h4 className="text-xl font-bold text-white mb-2">Centralized Coordination</h4>
+                            <p className="text-brand-100/80">Manage all your locations through a single point of contact.</p>
+                        </div>
+                        <div className="p-8 bg-brand-800/50 rounded-2xl border border-brand-700">
+                            <h4 className="text-xl font-bold text-white mb-2">Location-Specific Execution</h4>
+                            <p className="text-brand-100/80">On-ground support tailored to local requirements.</p>
+                        </div>
+                        <div className="p-8 bg-brand-800/50 rounded-2xl border border-brand-700">
+                            <h4 className="text-xl font-bold text-white mb-2">Consistent Quality</h4>
+                            <p className="text-brand-100/80">Uniform compliance and service standards everywhere.</p>
+                        </div>
+                    </div>
+                    <p className="text-center mt-12 text-xl font-semibold text-white">Wherever your workforce is, CLink HR delivers with reliability.</p>
                 </div>
             </section>
 
@@ -700,39 +683,28 @@ const Home = () => {
                         </div>
                     </div>
                 </div>
-            </section>
+            </section >
 
             {/* SECTION 10: Testimonials */}
             <section className="py-28 bg-brand-50 relative" >
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-16">
                         <span className="bg-white text-brand-600 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">Testimonials</span>
-                        <h3 className="text-3xl md:text-5xl font-extrabold text-slate-900 mt-4">What Our Partners Say</h3>
+                        <h3 className="text-3xl md:text-5xl font-extrabold text-slate-900 mt-4">What Our Clients Say</h3>
                     </div>
 
                     <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
                         {[
                             {
-                                text: "The team from CLink-HR Solutions has been partnering with us for over 9 months now... We have found their expertise of immense value.",
-                                author: "Images Group",
-                                role: "Corporate Partner"
-                            },
-                            {
-                                text: "We had approached CLink-HR to explore the possibility of an RPO assignment at GSK. They came back to us with a very workable model.",
-                                author: "GSK",
-                                role: "Pharmaceutical Giant"
-                            },
-                            {
-                                text: "eShakti.com engaged CLink-HR more than a year back... During this time, we have found their work to be commendable.",
-                                author: "eShakti.com",
-                                role: "E-commerce Leader"
-                            },
-                            {
-                                text: "Ever since we started working with Rajneesh and his team at CLink-HR, Human Resources changed from being a painful term to a smoothly running department.",
+                                text: "CLink HR helped us scale hiring across multiple locations with clear communication and predictable delivery.",
                                 author: "Corporate Client",
-                                role: "Business Head"
+                                role: "HR Head"
+                            },
+                            {
+                                text: "Their structured approach reduced our hiring timelines significantly.",
+                                author: "Strategic Partner",
+                                role: "Operations Manager"
                             }
-
                         ].map((testimonial, i) => (
                             <motion.div
                                 key={i}
@@ -752,41 +724,37 @@ const Home = () => {
                         ))}
                     </div>
                 </div>
-            </section>
+            </section >
 
 
 
 
 
             {/* ===== Partner Ecosystem Highlight Section ===== */}
-            <section className="py-24 bg-white relative overflow-hidden">
+            <section className="py-24 bg-white relative overflow-hidden" >
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="relative rounded-[2.5rem] bg-slate-900 overflow-hidden shadow-2xl">
                         {/* Decorative Background Elements */}
                         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-900/30 rounded-full blur-3xl -mr-20 -mt-20"></div>
-                        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-accent-900/10 rounded-full blur-3xl -ml-20 -mb-20"></div>
+                        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-brand-900/10 rounded-full blur-3xl -ml-20 -mb-20"></div>
 
                         <div className="relative z-10 grid lg:grid-cols-2 gap-12 p-8 md:p-16 items-center">
 
                             {/* Left Content */}
                             <div>
                                 <span className="inline-block py-1 px-3 rounded-full bg-slate-800 border border-slate-700 text-brand-300 text-xs font-bold tracking-widest uppercase mb-6">
-                                    Strategic Partnership
+                                    Delivery Ecosystem
                                 </span>
                                 <h2 className="text-3xl md:text-5xl font-extrabold text-white mb-6 leading-tight">
-                                    Scale with our <br /> <span className="text-brand-400">IPP Model</span>
+                                    A Structured <br /> <span className="text-brand-400">Delivery Ecosystem</span>
                                 </h2>
                                 <p className="text-slate-400 text-lg leading-relaxed mb-8">
-                                    The <strong>Implementation Partner Program (IPP)</strong> empowers consultancies and agencies to deliver enterprise-grade HR solutions using our platform.
-                                    Gain access to exclusive resources, training, and revenue streams.
+                                    Our delivery is enabled through a structured partner ecosystem, allowing faster execution while maintaining quality, governance, and accountability.
                                 </p>
 
                                 <div className="flex flex-col sm:flex-row gap-4">
                                     <button className="bg-brand-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-brand-500 transition-all shadow-lg hover:-translate-y-1 flex items-center justify-center gap-2">
-                                        Become a Partner <Briefcase className="w-5 h-5" />
-                                    </button>
-                                    <button className="bg-slate-800 text-white px-8 py-4 rounded-xl font-bold border border-slate-700 hover:bg-slate-700 transition-all flex items-center justify-center">
-                                        Program Details
+                                        Partner With Us <Briefcase className="w-5 h-5" />
                                     </button>
                                 </div>
                             </div>
@@ -794,18 +762,17 @@ const Home = () => {
                             {/* Right Content - Feature List Card */}
                             <div className="bg-slate-800/50 rounded-3xl p-8 border border-slate-700 backdrop-blur-sm">
                                 <h3 className="text-xl font-bold text-white mb-6 flex items-center gap-3">
-                                    <div className="w-10 h-10 rounded-lg bg-accent-500/20 flex items-center justify-center text-accent-400">
+                                    <div className="w-10 h-10 rounded-lg bg-brand-500/20 flex items-center justify-center text-brand-400">
                                         <Briefcase className="w-6 h-6" />
                                     </div>
-                                    Partner Benefits
+                                    CLink HR Manages:
                                 </h3>
 
                                 <ul className="space-y-4">
                                     {[
-                                        { title: 'Revenue Sharing', desc: 'Attractive commission structures on successful implementations.' },
-                                        { title: 'Training & Certification', desc: 'Full access to our LMS and certification programs.' },
-                                        { title: 'Dedicated Support', desc: 'Priority technical and functional support for your clients.' },
-                                        { title: 'Marketing Assets', desc: 'Co-branded collateral and sales enabling tools.' }
+                                        { title: 'Client Relationships', desc: 'We handle all client agreements and frontend relationships.' },
+                                        { title: 'Coordination & Escalation', desc: 'Centralized handling of all operational escalations.' },
+                                        { title: 'Reporting & Governance', desc: 'Unified reporting and strict payout governance.' },
                                     ].map((item, i) => (
                                         <li key={i} className="flex gap-4 items-start p-4 rounded-xl hover:bg-slate-800 transition-colors border border-transparent hover:border-slate-700 group">
                                             <div className="mt-1 w-6 h-6 rounded-full bg-brand-900/50 border border-brand-500/30 flex items-center justify-center text-brand-400 shrink-0 group-hover:bg-brand-500 group-hover:text-white transition-all">
@@ -822,12 +789,45 @@ const Home = () => {
                         </div>
                     </div>
                 </div>
+            </section >
+
+            {/* ===== IPP SECTION ===== */}
+            <section className="py-24 bg-slate-900 text-white relative overflow-hidden text-center">
+                <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+                <div className="max-w-5xl mx-auto px-4 relative z-10">
+                    <span className="inline-block py-1 px-3 rounded-full bg-brand-500/20 text-brand-300 text-xs font-bold uppercase tracking-wider mb-6 border border-brand-500/30">
+                        Strategic Partnership
+                    </span>
+                    <h2 className="text-3xl md:text-5xl font-extrabold mb-6">
+                        Scale with our <span className="text-brand-400">IPP Model</span>
+                    </h2>
+                    <p className="text-slate-400 text-lg leading-relaxed mb-12 max-w-3xl mx-auto">
+                        The <strong>Implementation Partner Program (IPP)</strong> empowers HR consultancies and agencies to deliver enterprise-grade solutions using our platform. Gain access to exclusive resources, training, and revenue streams.
+                    </p>
+
+                    <div className="grid md:grid-cols-3 gap-8 text-left mb-12">
+                        <div className="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-brand-500 transition-colors">
+                            <h4 className="text-xl font-bold text-white mb-2">Revenue Sharing</h4>
+                            <p className="text-slate-400 text-sm">Attractive commission structures on successful implementations and recurring revenue.</p>
+                        </div>
+                        <div className="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-brand-500 transition-colors">
+                            <h4 className="text-xl font-bold text-white mb-2">Training & Support</h4>
+                            <p className="text-slate-400 text-sm">Full access to our LMS, certification programs, and dedicated technical support.</p>
+                        </div>
+                        <div className="bg-slate-800 p-6 rounded-2xl border border-slate-700 hover:border-brand-500 transition-colors">
+                            <h4 className="text-xl font-bold text-white mb-2">Growth Enablement</h4>
+                            <p className="text-slate-400 text-sm">Co-branded marketing assets and sales enabling tools to help you win more business.</p>
+                        </div>
+                    </div>
+
+                    <button className="bg-brand-600 text-white px-10 py-4 rounded-xl font-bold hover:bg-brand-500 transition-all shadow-lg hover:-translate-y-1">
+                        Become an IPP Partner
+                    </button>
+                </div>
             </section>
 
-
-
             {/* HRMS Software Section */}
-            <section className="py-24 bg-slate-50 overflow-hidden relative">
+            <section className="py-24 bg-slate-50 overflow-hidden relative" >
                 <div className="absolute top-0 left-0 w-full h-1/2 bg-white skew-y-3 origin-left -z-0"></div>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                     <div className="lg:grid lg:grid-cols-2 gap-20 items-center">
@@ -866,10 +866,10 @@ const Home = () => {
                         </div>
                     </div>
                 </div>
-            </section>
+            </section >
 
             {/* About Us Section */}
-            <section id="about" className="py-24 bg-white">
+            <section id="about" className="py-24 bg-white" >
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 
@@ -908,7 +908,7 @@ const Home = () => {
                                     className="inline-flex items-center justify-center bg-brand-600 text-white px-8 py-3 rounded-full font-bold hover:bg-brand-700 transition-all shadow-lg hover:-translate-y-1"
                                 >
                                     Our Story
-                                    <span className="ml-2">â†’</span>
+                                    <span className="ml-2">→</span>
                                 </a>
                                 <a
                                     href="/team"
@@ -951,9 +951,9 @@ const Home = () => {
                 </div>
 
                 <div className="max-w-4xl mx-auto px-4 text-center text-white relative z-10">
-                    <h2 className="text-4xl md:text-5xl font-extrabold mb-6">Ready to Optimize Your HR Operations?</h2>
+                    <h2 className="text-4xl md:text-5xl font-extrabold mb-6">Ready to Simplify Hiring & Workforce Management?</h2>
                     <p className="text-brand-100 text-xl mb-12 max-w-2xl mx-auto leading-relaxed">
-                        Contact our consultants today for a free strategy session on recruitment or payroll outsourcing.
+                        Whether you are hiring one role or managing a distributed workforce, CLink HR is ready to support your growth.
                     </p>
 
                     <div className="flex flex-col sm:flex-row justify-center gap-6">
@@ -961,14 +961,14 @@ const Home = () => {
                             onClick={() => setOpenForm(true)}
                             className="bg-white text-brand-600 px-12 py-5 rounded-2xl font-bold hover:bg-brand-50 transition-all shadow-xl hover:-translate-y-1 text-lg"
                         >
-                            Get in Touch
+                            Submit Your Requirement
                         </button>
 
                         <button
                             onClick={() => setOpenBusinessForm(true)}
                             className="bg-transparent border-2 border-brand-300 text-white px-12 py-5 rounded-2xl font-bold hover:bg-brand-700 hover:border-brand-200 transition-all shadow-xl hover:-translate-y-1 text-lg"
                         >
-                            Business Enquiries
+                            Schedule a Consultation
                         </button>
 
                     </div>
@@ -976,288 +976,292 @@ const Home = () => {
             </section>
 
             {/* Modal Form */}
-            {openForm && (
-                <div className="fixed inset-0 z-50 flex items-center justify-center px-4">
-                    {/* Overlay */}
-                    <div
-                        onClick={() => setOpenForm(false)}
-                        className="absolute inset-0 bg-black/60"
-                    />
-
-                    {/* Modal Box */}
-                    <div className="relative w-full max-w-lg bg-white rounded-2xl shadow-2xl p-6 sm:p-8">
-                        {/* Close Button */}
-                        <button
+            {
+                openForm && (
+                    <div className="fixed inset-0 z-50 flex items-center justify-center px-4">
+                        {/* Overlay */}
+                        <div
                             onClick={() => setOpenForm(false)}
-                            className="absolute top-4 right-4 text-gray-500 hover:text-gray-800 text-2xl"
-                        >
-                            âœ•
-                        </button>
+                            className="absolute inset-0 bg-black/60"
+                        />
 
-                        <h3 className="text-2xl font-bold text-gray-900 mb-2">Get in Touch</h3>
-                        <p className="text-gray-600 mb-6">
-                            Fill the form and our team will contact you shortly.
-                        </p>
+                        {/* Modal Box */}
+                        <div className="relative w-full max-w-lg bg-white rounded-2xl shadow-2xl p-6 sm:p-8">
+                            {/* Close Button */}
+                            <button
+                                onClick={() => setOpenForm(false)}
+                                className="absolute top-4 right-4 text-gray-500 hover:text-gray-800 text-2xl"
+                            >
+                                ✕
+                            </button>
 
-                        <form onSubmit={handleSubmit} className="space-y-4">
-                            <div>
-                                <label className="block text-sm font-semibold text-gray-700 mb-1">
-                                    Full Name
-                                </label>
-                                <input
-                                    type="text"
-                                    name="name"
-                                    required
-                                    value={formData.name}
-                                    onChange={handleChange}
-                                    placeholder="Enter your full name"
-                                    className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-500"
-                                />
-                            </div>
+                            <h3 className="text-2xl font-bold text-gray-900 mb-2">Get in Touch</h3>
+                            <p className="text-gray-600 mb-6">
+                                Fill the form and our team will contact you shortly.
+                            </p>
 
-                            <div>
-                                <label className="block text-sm font-semibold text-gray-700 mb-1">
-                                    Email Address
-                                </label>
-                                <input
-                                    type="email"
-                                    name="email"
-                                    required
-                                    value={formData.email}
-                                    onChange={handleChange}
-                                    placeholder="Enter your email"
-                                    pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$"
-                                    title="Please enter a valid email (example: name@gmail.com)"
-                                    className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-500"
-                                />
-                            </div>
-
-                            <div>
-                                <label className="block text-sm font-semibold text-gray-700 mb-1">
-                                    Phone Number
-                                </label>
-
-                                <div className="flex">
-                                    {/* Country Code Fixed */}
-                                    <span className="px-4 py-3 bg-gray-100 border border-gray-300 rounded-l-xl text-gray-700 font-semibold">
-                                        +91
-                                    </span>
-
-                                    {/* 10 digit only */}
+                            <form onSubmit={handleSubmit} className="space-y-4">
+                                <div>
+                                    <label className="block text-sm font-semibold text-gray-700 mb-1">
+                                        Full Name
+                                    </label>
                                     <input
-                                        type="tel"
-                                        name="phone"
+                                        type="text"
+                                        name="name"
                                         required
-                                        value={formData.phone}
-                                        onChange={(e) => {
-                                            const onlyDigits = e.target.value.replace(/\D/g, ""); // only numbers
-                                            if (onlyDigits.length <= 10) {
-                                                setFormData((prev) => ({ ...prev, phone: onlyDigits }));
-                                            }
-                                        }}
-                                        placeholder="Enter 10 digit number"
-                                        maxLength={10}
-                                        pattern="[0-9]{10}"
-                                        className="w-full px-4 py-3 rounded-r-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                                        value={formData.name}
+                                        onChange={handleChange}
+                                        placeholder="Enter your full name"
+                                        className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-500"
                                     />
                                 </div>
 
-                                <p className="text-xs text-gray-500 mt-1">
-                                    Enter 10 digit mobile number
-                                </p>
-                            </div>
+                                <div>
+                                    <label className="block text-sm font-semibold text-gray-700 mb-1">
+                                        Email Address
+                                    </label>
+                                    <input
+                                        type="email"
+                                        name="email"
+                                        required
+                                        value={formData.email}
+                                        onChange={handleChange}
+                                        placeholder="Enter your email"
+                                        pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$"
+                                        title="Please enter a valid email (example: name@gmail.com)"
+                                        className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                                    />
+                                </div>
+
+                                <div>
+                                    <label className="block text-sm font-semibold text-gray-700 mb-1">
+                                        Phone Number
+                                    </label>
+
+                                    <div className="flex">
+                                        {/* Country Code Fixed */}
+                                        <span className="px-4 py-3 bg-gray-100 border border-gray-300 rounded-l-xl text-gray-700 font-semibold">
+                                            +91
+                                        </span>
+
+                                        {/* 10 digit only */}
+                                        <input
+                                            type="tel"
+                                            name="phone"
+                                            required
+                                            value={formData.phone}
+                                            onChange={(e) => {
+                                                const onlyDigits = e.target.value.replace(/\D/g, ""); // only numbers
+                                                if (onlyDigits.length <= 10) {
+                                                    setFormData((prev) => ({ ...prev, phone: onlyDigits }));
+                                                }
+                                            }}
+                                            placeholder="Enter 10 digit number"
+                                            maxLength={10}
+                                            pattern="[0-9]{10}"
+                                            className="w-full px-4 py-3 rounded-r-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                                        />
+                                    </div>
+
+                                    <p className="text-xs text-gray-500 mt-1">
+                                        Enter 10 digit mobile number
+                                    </p>
+                                </div>
 
 
-                            <div>
-                                <label className="block text-sm font-semibold text-gray-700 mb-1">
-                                    Message
-                                </label>
-                                <textarea
-                                    name="message"
-                                    rows="4"
-                                    required
-                                    value={formData.message}
-                                    onChange={handleChange}
-                                    placeholder="Tell us what you need..."
-                                    className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-500"
-                                />
-                            </div>
+                                <div>
+                                    <label className="block text-sm font-semibold text-gray-700 mb-1">
+                                        Message
+                                    </label>
+                                    <textarea
+                                        name="message"
+                                        rows="4"
+                                        required
+                                        value={formData.message}
+                                        onChange={handleChange}
+                                        placeholder="Tell us what you need..."
+                                        className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                                    />
+                                </div>
 
-                            <button
-                                type="submit"
-                                className="w-full bg-brand-600 text-white py-3 rounded-xl font-bold hover:bg-brand-700 transition-all shadow-lg"
-                            >
-                                Submit Request
-                            </button>
-                        </form>
+                                <button
+                                    type="submit"
+                                    className="w-full bg-brand-600 text-white py-3 rounded-xl font-bold hover:bg-brand-700 transition-all shadow-lg"
+                                >
+                                    Submit Request
+                                </button>
+                            </form>
+                        </div>
                     </div>
-                </div>
-            )}
+                )
+            }
             {/* Business Enquiry Modal */}
-            {openBusinessForm && (
-                <div className="fixed inset-0 z-50 flex items-center justify-center px-4">
-                    {/* Overlay */}
-                    <div
-                        onClick={() => setOpenBusinessForm(false)}
-                        className="absolute inset-0 bg-black/60"
-                    />
-
-                    {/* Modal Box */}
-                    <div className="relative w-full max-w-xl bg-white rounded-2xl shadow-2xl p-6 sm:p-8 max-h-[85vh] overflow-y-auto">
-                        {/* Close */}
-                        <button
+            {
+                openBusinessForm && (
+                    <div className="fixed inset-0 z-50 flex items-center justify-center px-4">
+                        {/* Overlay */}
+                        <div
                             onClick={() => setOpenBusinessForm(false)}
-                            className="absolute top-4 right-4 text-gray-500 hover:text-gray-800 text-2xl"
-                        >
-                            âœ•
-                        </button>
+                            className="absolute inset-0 bg-black/60"
+                        />
 
-                        <h2 className="text-3xl font-bold text-center text-slate-900 mb-8">
-                            Business Enquiry
-                        </h2>
+                        {/* Modal Box */}
+                        <div className="relative w-full max-w-xl bg-white rounded-2xl shadow-2xl p-6 sm:p-8 max-h-[85vh] overflow-y-auto">
+                            {/* Close */}
+                            <button
+                                onClick={() => setOpenBusinessForm(false)}
+                                className="absolute top-4 right-4 text-gray-500 hover:text-gray-800 text-2xl"
+                            >
+                                ✕
+                            </button>
 
-                        <form onSubmit={handleBusinessSubmit} className="space-y-5">
-                            {/* Name */}
-                            <div>
-                                <label className="block font-semibold text-slate-800 mb-2">
-                                    Name<span className="text-red-500">*</span>
-                                </label>
-                                <input
-                                    type="text"
-                                    name="name"
-                                    required
-                                    value={businessData.name}
-                                    onChange={handleBusinessChange}
-                                    placeholder="Enter Name"
-                                    className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
-                                />
+                            <h2 className="text-3xl font-bold text-center text-slate-900 mb-8">
+                                Business Enquiry
+                            </h2>
 
-                            </div>
-
-                            {/* Designation */}
-                            <div>
-                                <label className="block font-semibold text-slate-800 mb-2">
-                                    Designation<span className="text-red-500">*</span>
-                                </label>
-                                <input
-                                    type="text"
-                                    name="designation"
-                                    required
-                                    value={businessData.designation}
-                                    onChange={handleBusinessChange}
-                                    placeholder="Enter Designation"
-                                    className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
-                                />
-                            </div>
-
-                            {/* Company */}
-                            <div>
-                                <label className="block font-semibold text-slate-800 mb-2">
-                                    Company<span className="text-red-500">*</span>
-                                </label>
-                                <input
-                                    type="text"
-                                    name="company"
-                                    required
-                                    value={businessData.company}
-                                    onChange={handleBusinessChange}
-                                    placeholder="Enter Company Name"
-                                    className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
-                                />
-                            </div>
-
-                            {/* Location */}
-                            <div>
-                                <label className="block font-semibold text-slate-800 mb-2">
-                                    Location<span className="text-red-500">*</span>
-                                </label>
-                                <input
-                                    type="text"
-                                    name="location"
-                                    required
-                                    value={businessData.location}
-                                    onChange={handleBusinessChange}
-                                    placeholder="Enter Location"
-                                    className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
-                                />
-                            </div>
-
-                            {/* Mobile */}
-                            <div>
-                                <label className="block font-semibold text-slate-800 mb-2">
-                                    Mobile No<span className="text-red-500">*</span>
-                                </label>
-
-                                <div className="flex">
-                                    <span className="px-4 py-3 bg-slate-100 border border-slate-300 rounded-l-lg text-slate-700 font-semibold">
-                                        +91
-                                    </span>
-
+                            <form onSubmit={handleBusinessSubmit} className="space-y-5">
+                                {/* Name */}
+                                <div>
+                                    <label className="block font-semibold text-slate-800 mb-2">
+                                        Name<span className="text-red-500">*</span>
+                                    </label>
                                     <input
-                                        type="tel"
-                                        name="phone"
+                                        type="text"
+                                        name="name"
                                         required
-                                        value={businessData.phone}
-                                        onChange={(e) => {
-                                            const onlyDigits = e.target.value.replace(/\D/g, "");
-                                            if (onlyDigits.length <= 10) {
-                                                setBusinessData((prev) => ({ ...prev, phone: onlyDigits }));
-                                            }
-                                        }}
-                                        placeholder="Enter Mobile No."
-                                        maxLength={10}
-                                        pattern="[0-9]{10}"
-                                        title="Enter 10 digit Indian mobile number"
-                                        className="w-full border border-slate-300 rounded-r-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                                        value={businessData.name}
+                                        onChange={handleBusinessChange}
+                                        placeholder="Enter Name"
+                                        className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                                    />
+
+                                </div>
+
+                                {/* Designation */}
+                                <div>
+                                    <label className="block font-semibold text-slate-800 mb-2">
+                                        Designation<span className="text-red-500">*</span>
+                                    </label>
+                                    <input
+                                        type="text"
+                                        name="designation"
+                                        required
+                                        value={businessData.designation}
+                                        onChange={handleBusinessChange}
+                                        placeholder="Enter Designation"
+                                        className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
                                     />
                                 </div>
-                            </div>
 
-                            {/* Email */}
-                            <div>
-                                <label className="block font-semibold text-slate-800 mb-2">
-                                    Email<span className="text-red-500">*</span>
-                                </label>
-                                <input
-                                    type="email"
-                                    name="email"
-                                    required
-                                    value={businessData.email}
-                                    onChange={handleBusinessChange}
-                                    placeholder="Enter Email ID"
-                                    pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$"
-                                    title="Please enter a valid email (example: name@gmail.com)"
-                                    className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
-                                />
-                            </div>
+                                {/* Company */}
+                                <div>
+                                    <label className="block font-semibold text-slate-800 mb-2">
+                                        Company<span className="text-red-500">*</span>
+                                    </label>
+                                    <input
+                                        type="text"
+                                        name="company"
+                                        required
+                                        value={businessData.company}
+                                        onChange={handleBusinessChange}
+                                        placeholder="Enter Company Name"
+                                        className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                                    />
+                                </div>
 
-                            {/* Requirement */}
-                            <div>
-                                <label className="block font-semibold text-slate-800 mb-2">
-                                    Nature of requirement<span className="text-red-500">*</span>
-                                </label>
-                                <textarea
-                                    name="requirement"
-                                    required
-                                    value={businessData.requirement}
-                                    onChange={handleBusinessChange}
-                                    placeholder="Enter Message"
-                                    rows={4}
-                                    className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
-                                />
-                            </div>
+                                {/* Location */}
+                                <div>
+                                    <label className="block font-semibold text-slate-800 mb-2">
+                                        Location<span className="text-red-500">*</span>
+                                    </label>
+                                    <input
+                                        type="text"
+                                        name="location"
+                                        required
+                                        value={businessData.location}
+                                        onChange={handleBusinessChange}
+                                        placeholder="Enter Location"
+                                        className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                                    />
+                                </div>
 
-                            {/* Submit */}
-                            <button
-                                type="submit"
-                                className="w-full bg-brand-600 text-white py-3 rounded-xl font-bold hover:bg-brand-700 transition-all shadow-lg"
-                            >
-                                Submit
-                            </button>
-                        </form>
+                                {/* Mobile */}
+                                <div>
+                                    <label className="block font-semibold text-slate-800 mb-2">
+                                        Mobile No<span className="text-red-500">*</span>
+                                    </label>
+
+                                    <div className="flex">
+                                        <span className="px-4 py-3 bg-slate-100 border border-slate-300 rounded-l-lg text-slate-700 font-semibold">
+                                            +91
+                                        </span>
+
+                                        <input
+                                            type="tel"
+                                            name="phone"
+                                            required
+                                            value={businessData.phone}
+                                            onChange={(e) => {
+                                                const onlyDigits = e.target.value.replace(/\D/g, "");
+                                                if (onlyDigits.length <= 10) {
+                                                    setBusinessData((prev) => ({ ...prev, phone: onlyDigits }));
+                                                }
+                                            }}
+                                            placeholder="Enter Mobile No."
+                                            maxLength={10}
+                                            pattern="[0-9]{10}"
+                                            title="Enter 10 digit Indian mobile number"
+                                            className="w-full border border-slate-300 rounded-r-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                                        />
+                                    </div>
+                                </div>
+
+                                {/* Email */}
+                                <div>
+                                    <label className="block font-semibold text-slate-800 mb-2">
+                                        Email<span className="text-red-500">*</span>
+                                    </label>
+                                    <input
+                                        type="email"
+                                        name="email"
+                                        required
+                                        value={businessData.email}
+                                        onChange={handleBusinessChange}
+                                        placeholder="Enter Email ID"
+                                        pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$"
+                                        title="Please enter a valid email (example: name@gmail.com)"
+                                        className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                                    />
+                                </div>
+
+                                {/* Requirement */}
+                                <div>
+                                    <label className="block font-semibold text-slate-800 mb-2">
+                                        Nature of requirement<span className="text-red-500">*</span>
+                                    </label>
+                                    <textarea
+                                        name="requirement"
+                                        required
+                                        value={businessData.requirement}
+                                        onChange={handleBusinessChange}
+                                        placeholder="Enter Message"
+                                        rows={4}
+                                        className="w-full border border-slate-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                                    />
+                                </div>
+
+                                {/* Submit */}
+                                <button
+                                    type="submit"
+                                    className="w-full bg-brand-600 text-white py-3 rounded-xl font-bold hover:bg-brand-700 transition-all shadow-lg"
+                                >
+                                    Submit
+                                </button>
+                            </form>
+                        </div>
                     </div>
-                </div>
-            )}
+                )
+            }
 
 
         </>
