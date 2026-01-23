@@ -16,16 +16,18 @@ import FAQsClients from './pages/resources/FAQsClients';
 import FAQsPartners from './pages/resources/FAQsPartners';
 import CaseStudies from './pages/resources/CaseStudies';
 
-import RecruitmentServices from './pages/services/RecruitmentServices';
+import Services from './pages/services/Services';
+import RecruitmentServices from './pages/services/recruitment/RecruitmentServices';
 import PermanentHiring from './pages/services/recruitment/PermanentHiring';
 import ContractStaffing from './pages/services/recruitment/ContractStaffing';
+import BulkHiring from './pages/services/recruitment/BulkHiring';
 import ExecutiveSearch from './pages/services/recruitment/ExecutiveSearch';
 
-import PayrollServices from './pages/services/PayrollServices';
+import PayrollServices from './pages/services/payroll/PayrollServices';
 import ThirdPartyPayroll from './pages/services/payroll/ThirdPartyPayroll';
 import EndToEndPayroll from './pages/services/payroll/EndToEndPayroll';
 
-import OtherHRServices from './pages/services/OtherHRServices';
+import OtherHRServices from './pages/services/other/OtherHRServices';
 import HRAuditServices from './pages/services/other/HRAuditServices';
 
 import HiringSolutions from './pages/solutions/HiringSolutions';
@@ -58,6 +60,7 @@ const App = () => {
 
       <main className="flex-grow">
         <Routes>
+          {/* Main Service Routes */}
           <Route path="/" element={<Home />} />
           <Route path="/company/about" element={<AboutUs />} />
           <Route path="/company/vision-mission" element={<VisionMission />} />
@@ -70,9 +73,11 @@ const App = () => {
           <Route path="/resources/faqs-partners" element={<FAQsPartners />} />
           <Route path="/resources/case-studies" element={<CaseStudies />} />
 
+          <Route path="/services" element={<Services />} />
           <Route path="/services/recruitment" element={<RecruitmentServices />} />
           <Route path="/services/recruitment/permanent-hiring" element={<PermanentHiring />} />
           <Route path="/services/recruitment/contract-staffing" element={<ContractStaffing />} />
+          <Route path="/services/recruitment/bulk-hiring" element={<BulkHiring />} />
           <Route path="/services/recruitment/executive-search" element={<ExecutiveSearch />} />
 
           <Route path="/services/payroll" element={<PayrollServices />} />

@@ -15,24 +15,24 @@ export const NAVIGATION = [
   },
   {
     label: 'Services',
-    path: '/services/recruitment',
+    path: '/services',
     children: [
       {
         label: 'Recruitment Services',
         path: '/services/recruitment',
         children: [
-          { label: 'Permanent Hiring', path: '/services/recruitment#permanent' },
-          { label: 'Contract Staffing', path: '/services/recruitment#contract' },
-          { label: 'Bulk / Volume Hiring', path: '/services/recruitment#hiring' },
-          { label: 'Executive Search', path: '/services/recruitment#executive' }
+          { label: 'Permanent Hiring', path: '/services/recruitment/permanent-hiring' },
+          { label: 'Contract Staffing', path: '/services/recruitment/contract-staffing' },
+          { label: 'Bulk / Volume Hiring', path: '/services/recruitment/bulk-hiring' },
+          { label: 'Executive Search', path: '/services/recruitment/executive-search' }
         ]
       },
       {
         label: 'Payroll & HR Services',
         path: '/services/payroll',
         children: [
-          { label: 'End-to-End Payroll', path: '/services/payroll#end-to-end' },
-          { label: 'Third-Party Payroll', path: '/services/payroll#third-party' },
+          { label: 'End-to-End Payroll', path: '/services/payroll/end-to-end-payroll' },
+          { label: 'Third-Party Payroll', path: '/services/payroll/third-party-payroll' },
           { label: 'Statutory Compliance', path: '/services/payroll#compliance' },
           { label: 'HR Operations Support', path: '/services/payroll#operations' }
         ]
@@ -43,7 +43,7 @@ export const NAVIGATION = [
         children: [
           { label: 'HR Policy Setup', path: '/services/other#policy' },
           { label: 'Background Verification', path: '/services/other#bgv' },
-          { label: 'HR Audit Services', path: '/services/other#audit' }
+          { label: 'HR Audit Services', path: '/services/other/hr-audit' }
         ]
       }
     ]
@@ -137,7 +137,7 @@ export const NAVIGATION = [
 export const FOOTER_LINKS = {
   company: [
     { label: 'About CLink HR', path: '/company/about' },
-    { label: 'Services', path: '/services/recruitment' },
+    { label: 'Services', path: '/services' },
     { label: 'Industries', path: '/industries' },
     { label: 'How It Works', path: '/how-it-works' },
     { label: 'Careers', path: '/company/careers' }
