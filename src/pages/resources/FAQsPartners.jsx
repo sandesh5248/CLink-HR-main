@@ -7,7 +7,8 @@ import {
     DollarSign,
     Users,
     CheckCircle,
-    ArrowRight
+    ArrowRight,
+    Search
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -15,16 +16,16 @@ const AccordionItem = ({ question, answer, isOpen, onClick }) => {
     return (
         <motion.div
             initial={false}
-            className={`border border-slate-200 rounded-2xl overflow-hidden mb-4 transition-all duration-300 ${isOpen ? 'bg-white shadow-md border-brand-200' : 'bg-white hover:border-brand-200'}`}
+            className={`border border-slate-200 rounded-2xl overflow-hidden mb-4 transition-all duration-300 ${isOpen ? 'bg-white shadow-lg ring-1 ring-brand-100 border-brand-200' : 'bg-white hover:border-brand-300'}`}
         >
             <button
                 onClick={onClick}
                 className="w-full flex items-center justify-between p-6 text-left focus:outline-none"
             >
-                <span className={`text-lg font-bold ${isOpen ? 'text-brand-700' : 'text-slate-800'}`}>
+                <span className={`text-lg font-bold pr-8 ${isOpen ? 'text-brand-700' : 'text-slate-800'}`}>
                     {question}
                 </span>
-                <span className={`ml-4 p-2 rounded-full transition-colors ${isOpen ? 'bg-brand-100 text-brand-600' : 'bg-slate-100 text-slate-500'}`}>
+                <span className={`p-2 rounded-full transition-colors flex-shrink-0 ${isOpen ? 'bg-brand-100 text-brand-600' : 'bg-slate-50 text-slate-400'}`}>
                     {isOpen ? <Minus className="w-5 h-5" /> : <Plus className="w-5 h-5" />}
                 </span>
             </button>
@@ -36,7 +37,7 @@ const AccordionItem = ({ question, answer, isOpen, onClick }) => {
                         exit={{ height: 0, opacity: 0 }}
                         transition={{ duration: 0.3 }}
                     >
-                        <div className="px-6 pb-6 text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                        <div className="px-6 pb-8 text-slate-600 leading-relaxed border-t border-slate-50 pt-4 text-base">
                             {answer}
                         </div>
                     </motion.div>
@@ -71,23 +72,32 @@ const FAQsPartners = () => {
             answer: "The Zryoss ecosystem provides the technology backbone, ensuring transparent tracking of REQUIREMENTS, SUBMISSIONS, and PAYOUTS. It simplifies governance and improves efficiency."
         },
         {
-            question: "Is there a joining fee?",
-            answer: "Please contact our partnership team for details regarding the current onboarding schemes and commercial terms."
+            question: "Is there a joining fee or deposit?",
+            answer: "Please contact our partnership team for details regarding the current onboarding schemes and commercial terms. We have flexible models suited for different partner types."
         }
     ];
 
     return (
-        <div className="pt-20 min-h-screen bg-slate-50">
+        <div className="min-h-screen bg-slate-50">
             {/* Hero Section */}
-            <section className="bg-slate-900 py-24 relative overflow-hidden">
-                <div className="absolute inset-0 opacity-20 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-brand-600 via-slate-900 to-black"></div>
+            <section className="bg-brand-950 py-32 relative overflow-hidden">
+                <div className="absolute inset-0">
+                    <img
+                        src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2064&q=80"
+                        alt="Partnership Handshake"
+                        className="w-full h-full object-cover opacity-80"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-br from-brand-950 via-brand-900/90 to-brand-950/80 mix-blend-multiply"></div>
+                    <div className="absolute inset-0 bg-black/40"></div>
+                </div>
+
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8 }}
                     >
-                        <span className="inline-block py-1.5 px-4 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300 text-sm font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
+                        <span className="inline-block py-1.5 px-4 rounded-full bg-blue-900/50 border border-blue-500/30 text-blue-200 text-sm font-bold tracking-widest uppercase mb-6 backdrop-blur-md shadow-lg">
                             Partner Ecosystem
                         </span>
                         <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-6">
@@ -97,16 +107,28 @@ const FAQsPartners = () => {
                             (Enabled & Managed by the Zryoss Ecosystem)
                         </p>
                         <p className="text-lg text-slate-400 max-w-3xl mx-auto leading-relaxed font-light">
-                            Frequently Asked Questions for IPP Partners. This section explains how the IPP (Individual Partner Program) works at CLink HR, enabled and managed through the Zryoss ecosystem.
+                            Everything you need to know about joining India's fastest-growing recruitment partner network.
                         </p>
                     </motion.div>
                 </div>
             </section>
 
             {/* FAQs List */}
-            <section className="py-20 bg-slate-50 relative">
-                <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-                    <div className="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 mb-12">
+            <section className="py-24 bg-white relative -mt-10 rounded-t-[3rem] z-20">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="text-center mb-12">
+                        <h2 className="text-3xl font-bold text-slate-900 mb-4">Partner Program Details</h2>
+                        <div className="relative max-w-lg mx-auto mt-8">
+                            <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 text-slate-400 w-5 h-5" />
+                            <input
+                                type="text"
+                                placeholder="Search partner questions..."
+                                className="w-full pl-12 pr-4 py-4 rounded-full border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-200 transition-all shadow-sm"
+                            />
+                        </div>
+                    </div>
+
+                    <div className="space-y-4">
                         {faqs.map((faq, index) => (
                             <AccordionItem
                                 key={index}
@@ -124,34 +146,26 @@ const FAQsPartners = () => {
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            className="bg-white border border-brand-100 p-8 rounded-2xl relative shadow-lg"
+                            className="bg-brand-900 text-white p-10 rounded-[2.5rem] relative shadow-2xl overflow-hidden"
                         >
-                            <Users className="w-10 h-10 text-brand-600 absolute -top-5 left-1/2 transform -translate-x-1/2 bg-white rounded-full p-1 ring-4 ring-brand-50" />
-                            <p className="text-xl text-slate-800 font-medium italic">
-                                "Growth is better when shared. Join the CLink HR Partner Ecosystem today."
-                            </p>
+                            <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+                            <div className="relative z-10">
+                                <Users className="w-12 h-12 text-brand-400 mx-auto mb-6" />
+                                <p className="text-2xl font-serif italic mb-8">
+                                    "Growth is better when shared. Join the CLink HR Partner Ecosystem today."
+                                </p>
+                                <div className="flex flex-col sm:flex-row gap-6 justify-center">
+                                    <Link to="/partners" className="group flex items-center justify-center gap-3 bg-brand-500 text-white px-8 py-3 rounded-full font-bold hover:bg-brand-400 transition-all shadow-lg hover:-translate-y-1">
+                                        <Briefcase className="w-5 h-5" />
+                                        Join as an IPP
+                                    </Link>
+                                    <Link to="/contact" className="group flex items-center justify-center gap-3 bg-white/10 text-white border border-white/20 px-8 py-3 rounded-full font-bold hover:bg-white hover:text-brand-900 transition-all">
+                                        <DollarSign className="w-5 h-5" />
+                                        Partner Inquiry
+                                    </Link>
+                                </div>
+                            </div>
                         </motion.div>
-                    </div>
-                </div>
-            </section>
-
-            {/* CTA Section */}
-            <section className="py-20 bg-white border-t border-slate-100">
-                <div className="max-w-4xl mx-auto px-4 text-center">
-                    <h2 className="text-3xl font-bold text-slate-900 mb-6">Ready to Partner With Us?</h2>
-                    <p className="text-slate-600 mb-10 text-lg">
-                        Take the next step in your professional journey with CLink HR.
-                    </p>
-
-                    <div className="flex flex-col sm:flex-row gap-6 justify-center">
-                        <Link to="/partners" className="group flex items-center gap-3 bg-brand-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-brand-700 transition-all shadow-lg hover:-translate-y-1">
-                            <Briefcase className="w-5 h-5" />
-                            Join as an IPP
-                        </Link>
-                        <Link to="/contact" className="group flex items-center gap-3 bg-white text-slate-800 border border-slate-200 px-8 py-4 rounded-xl font-bold hover:border-brand-500 hover:text-brand-600 transition-all shadow-sm hover:shadow-md">
-                            <DollarSign className="w-5 h-5 group-hover:text-brand-500 transition-colors" />
-                            Partner Inquiry
-                        </Link>
                     </div>
                 </div>
             </section>

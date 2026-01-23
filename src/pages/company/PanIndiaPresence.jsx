@@ -6,161 +6,138 @@ import {
     Share2,
     Building,
     Users,
-    Briefcase,
     CheckCircle
 } from 'lucide-react';
 
-const FeatureCard = ({ title, description, benefits, icon: Icon, delay }) => (
+const RegionCard = ({ title, desc, img, delay }) => (
     <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        transition={{ duration: 0.6, delay }}
-        className="bg-white rounded-3xl p-8 border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-300 group"
+        transition={{ delay, duration: 0.6 }}
+        className="group relative overflow-hidden rounded-3xl h-80 shadow-lg cursor-pointer"
     >
-        <div className="w-14 h-14 bg-brand-50 rounded-2xl flex items-center justify-center text-brand-600 mb-6 group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
-            <Icon className="w-7 h-7" strokeWidth={1.5} />
+        <img
+            src={img}
+            alt={title}
+            className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+        <div className="absolute bottom-0 left-0 p-8 text-white">
+            <h3 className="text-2xl font-bold mb-2">{title}</h3>
+            <p className="text-slate-300 text-sm font-medium">{desc}</p>
         </div>
-
-        <h3 className="text-xl font-bold text-slate-900 mb-4">{title}</h3>
-        <p className="text-slate-600 mb-6 leading-relaxed">
-            {description}
-        </p>
-
-        {benefits && (
-            <div className="space-y-3 border-t border-slate-100 pt-6">
-                {benefits.map((benefit, i) => (
-                    <div key={i} className="flex items-start gap-3 text-sm font-medium text-slate-700">
-                        <CheckCircle className="w-4 h-4 text-brand-500 mt-0.5 shrink-0" />
-                        {benefit}
-                    </div>
-                ))}
-            </div>
-        )}
     </motion.div>
 );
 
 const PanIndiaPresence = () => {
     return (
-        <div className="pt-20 min-h-screen bg-slate-50">
+        <div className="min-h-screen bg-slate-50">
             {/* Hero Section */}
-            <section className="bg-brand-900 py-24 relative overflow-hidden">
-                <div className="absolute inset-0 opacity-10 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-brand-500 via-brand-900 to-black"></div>
-                {/* Decorative Map Pattern Background (Optional) */}
-                <div className="absolute inset-0 opacity-5 bg-[url('https://upload.wikimedia.org/wikipedia/commons/b/bb/India_High_Court_Regions_Map.svg')] bg-center bg-no-repeat bg-contain"></div>
+            <section className="bg-brand-950 py-32 relative overflow-hidden">
+                <div className="absolute inset-0">
+                    <img
+                        src="https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2076&q=80"
+                        alt="India Gate - Pan India"
+                        className="w-full h-full object-cover opacity-80"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-b from-brand-950/90 via-slate-900/80 to-brand-950/90 mix-blend-multiply"></div>
+                    <div className="absolute inset-0 bg-black/20"></div>
+                </div>
 
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
                     <motion.div
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8 }}
                     >
-                        <span className="inline-block py-1.5 px-4 rounded-full bg-brand-800 border border-brand-700 text-brand-200 text-sm font-bold tracking-widest uppercase mb-6 shadow-lg">
-                            Nationwide Reach
+                        <span className="inline-block py-1.5 px-4 rounded-full bg-orange-500/20 border border-orange-500/30 text-orange-300 text-sm font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
+                            Nationwide Network
                         </span>
-                        <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-6">
-                            Pan-India Presence
+                        <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight">
+                            Pan-India <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-white to-green-400">Reach</span>
                         </h1>
-                        <p className="text-xl text-brand-100 max-w-3xl mx-auto font-light leading-relaxed">
-                            Consistent Delivery. One partner. Multiple locations.
+                        <p className="text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
+                            One partner. Multiple locations. Consistent workforce solutions across every major business hub in India.
                         </p>
                     </motion.div>
                 </div>
             </section>
 
-            {/* Intro Content */}
-            <section className="py-20 bg-white">
-                <div className="max-w-4xl mx-auto px-4 text-center">
-                    <h2 className="text-3xl font-bold text-slate-900 mb-6">Designed for Multi-Location Operations</h2>
-                    <p className="text-lg text-slate-600 leading-relaxed mb-8">
-                        CLink HR supports organizations across India with a delivery model designed for multi-location hiring, distributed workforces, and region-specific workforce requirements. Our pan-India presence enables businesses to scale hiring and payroll operations efficiently—whether they operate from a single location or across multiple cities and states.
-                    </p>
-                </div>
-            </section>
-
-            {/* Coverage Grid */}
-            <section className="py-20 bg-slate-50">
+            {/* Regions Grid */}
+            <section className="py-24 bg-white relative -mt-10 rounded-t-[3rem] z-20">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-16">
-                        <span className="text-brand-600 font-bold uppercase tracking-widest text-sm">Where We Operate</span>
-                        <h2 className="text-3xl font-bold text-slate-900 mt-2">Coverage Across Key Regions</h2>
+                        <h2 className="text-3xl font-bold text-slate-900">Covering Every Hub</h2>
                     </div>
-
                     <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                        {[
-                            { title: "Metro Cities & Tier-1", icon: Building },
-                            { title: "Tier-2 & Tier-3 Markets", icon: MapPin },
-                            { title: "Industrial Belts", icon: Share2 },
-                            { title: "IT Corridors", icon: Globe }
-                        ].map((region, idx) => (
-                            <motion.div
-                                key={idx}
-                                initial={{ opacity: 0, scale: 0.9 }}
-                                whileInView={{ opacity: 1, scale: 1 }}
-                                viewport={{ once: true }}
-                                transition={{ delay: idx * 0.1 }}
-                                className="bg-white p-8 rounded-2xl text-center shadow-sm border border-slate-100 hover:shadow-lg transition-all"
-                            >
-                                <div className="w-16 h-16 mx-auto bg-brand-50 rounded-full flex items-center justify-center text-brand-600 mb-4">
-                                    <region.icon className="w-8 h-8" strokeWidth={1.5} />
-                                </div>
-                                <h3 className="font-bold text-slate-900 text-lg">{region.title}</h3>
-                            </motion.div>
-                        ))}
-                    </div>
-                    <p className="text-center text-slate-600 mt-8 max-w-2xl mx-auto">
-                        This wide reach allows us to respond quickly to regional hiring demands while maintaining centralized coordination and control.
-                    </p>
-                </div>
-            </section>
-
-            {/* Features Grid */}
-            <section className="py-20 bg-white">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        <FeatureCard
-                            title="Multi-Location Hiring"
-                            description="Managing workforce requirements across locations can be complex. We simplify this via centralized management."
-                            benefits={["Centralized requirement management", "Location-specific execution support", "Consistent processes across regions", "Single point of accountability"]}
-                            icon={Globe}
+                        <RegionCard
+                            title="Metro Cities"
+                            desc="Delhi NCR, Mumbai, Bangalore, Hyderabad, Chennai, Kolkata"
+                            img="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1527&q=80"
                             delay={0}
                         />
-                        <FeatureCard
-                            title="Local Understanding"
-                            description="Our delivery framework combines local market understanding with centralized governance."
-                            benefits={["Faster response to regional hiring needs", "Better alignment with local talent", "Consistent quality & compliance", "Transparent reporting"]}
-                            icon={MapPin}
+                        <RegionCard
+                            title="Tier-2 Growth Hubs"
+                            desc="Pune, Ahmedabad, Jaipur, Indore, Chandigarh"
+                            img="https://images.unsplash.com/photo-1599661046289-e31897846e41?ixlib=rb-4.0.3&auto=format&fit=crop&w=1527&q=80"
                             delay={0.1}
                         />
-                        <FeatureCard
-                            title="For Growing Businesses"
-                            description="Ideal for startups, enterprises, and distributed teams expanding into new regions."
-                            benefits={["Startups expanding new regions", "Enterprises with multi-city ops", "Remote / Distributed teams", "Contractual / Project workforce"]}
-                            icon={Users}
+                        <RegionCard
+                            title="Industrial Belts"
+                            desc="Manufacturing clusters in Gujarat, Maharashtra, TN"
+                            img="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
                             delay={0.2}
+                        />
+                        <RegionCard
+                            title="Emerging Tech Parks"
+                            desc="Noida, Kochi, Trivandrum, Bhubaneswar"
+                            img="https://images.unsplash.com/photo-1532009877282-3340270e0529?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+                            delay={0.3}
                         />
                     </div>
                 </div>
             </section>
 
-            {/* Highlight Box */}
-            <section className="py-20 bg-brand-50">
-                <div className="max-w-4xl mx-auto px-4 text-center">
-                    <motion.div
-                        initial={{ opacity: 0, scale: 0.95 }}
-                        whileInView={{ opacity: 1, scale: 1 }}
-                        viewport={{ once: true }}
-                        className="bg-white border text-center border-brand-200 p-12 rounded-3xl relative shadow-xl"
-                    >
-                        <Globe className="w-12 h-12 text-brand-600 mx-auto mb-6 opacity-20" />
-                        <h3 className="text-2xl font-bold text-slate-900 mb-4">Our Promise</h3>
-                        <p className="text-lg text-slate-600 mb-8 max-w-2xl mx-auto">
-                            No matter where your workforce is located, CLink HR ensures reliable delivery, predictable timelines, and centralized ownership.
-                        </p>
-                        <div className="inline-block bg-brand-600 text-white px-8 py-3 rounded-full font-bold text-lg shadow-lg">
-                            One partner. Multiple locations. Consistent solutions.
+            {/* Features / Why Us */}
+            <section className="py-24 bg-slate-50">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="grid md:grid-cols-2 gap-16 items-center">
+                        <div>
+                            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-6 leading-tight">
+                                Designed for <br /><span className="text-brand-600">Distributed Operations</span>
+                            </h2>
+                            <p className="text-lg text-slate-600 mb-8 leading-relaxed">
+                                Managing workforce requirements across locations can be complex. CLink HR simplifies this by offering a unified delivery framework that combines local execution with central governance.
+                            </p>
+
+                            <ul className="space-y-6">
+                                {[
+                                    { t: "Centralized Requirement Management", d: "One dashboard for all your hiring needs." },
+                                    { t: "Hyper-Local Execution", d: "Recruiters who understand the regional talent pulse." },
+                                    { t: "Uniform Compliance", d: "Consistent policies and statutory adherence nationwide." }
+                                ].map((item, i) => (
+                                    <li key={i} className="flex gap-4">
+                                        <div className="mt-1 bg-white p-2 rounded-lg shadow-sm border border-slate-100 h-fit">
+                                            <CheckCircle className="w-5 h-5 text-brand-500" />
+                                        </div>
+                                        <div>
+                                            <h4 className="font-bold text-slate-900">{item.t}</h4>
+                                            <p className="text-slate-500 text-sm">{item.d}</p>
+                                        </div>
+                                    </li>
+                                ))}
+                            </ul>
                         </div>
-                    </motion.div>
+                        <div className="relative">
+                            <div className="absolute inset-0 bg-brand-600 rounded-[2rem] rotate-3 opacity-10 blur-2xl"></div>
+                            <img
+                                src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?ixlib=rb-4.0.3&auto=format&fit=crop&w=1742&q=80"
+                                alt="Pan India Connectivity"
+                                className="relative rounded-[2rem] shadow-2xl border-4 border-white"
+                            />
+                        </div>
+                    </div>
                 </div>
             </section>
         </div>
