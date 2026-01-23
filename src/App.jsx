@@ -17,8 +17,16 @@ import FAQsPartners from './pages/resources/FAQsPartners';
 import CaseStudies from './pages/resources/CaseStudies';
 
 import RecruitmentServices from './pages/services/RecruitmentServices';
+import PermanentHiring from './pages/services/recruitment/PermanentHiring';
+import ContractStaffing from './pages/services/recruitment/ContractStaffing';
+import ExecutiveSearch from './pages/services/recruitment/ExecutiveSearch';
+
 import PayrollServices from './pages/services/PayrollServices';
+import ThirdPartyPayroll from './pages/services/payroll/ThirdPartyPayroll';
+import EndToEndPayroll from './pages/services/payroll/EndToEndPayroll';
+
 import OtherHRServices from './pages/services/OtherHRServices';
+import HRAuditServices from './pages/services/other/HRAuditServices';
 
 import HiringSolutions from './pages/solutions/HiringSolutions';
 import WorkforceSolutions from './pages/solutions/WorkforceSolutions';
@@ -63,8 +71,16 @@ const App = () => {
           <Route path="/resources/case-studies" element={<CaseStudies />} />
 
           <Route path="/services/recruitment" element={<RecruitmentServices />} />
+          <Route path="/services/recruitment/permanent-hiring" element={<PermanentHiring />} />
+          <Route path="/services/recruitment/contract-staffing" element={<ContractStaffing />} />
+          <Route path="/services/recruitment/executive-search" element={<ExecutiveSearch />} />
+
           <Route path="/services/payroll" element={<PayrollServices />} />
+          <Route path="/services/payroll/third-party-payroll" element={<ThirdPartyPayroll />} />
+          <Route path="/services/payroll/end-to-end-payroll" element={<EndToEndPayroll />} />
+
           <Route path="/services/other" element={<OtherHRServices />} />
+          <Route path="/services/other/hr-audit" element={<HRAuditServices />} />
 
 
           <Route path="/solutions/hiring" element={<HiringSolutions />} />
