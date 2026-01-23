@@ -169,17 +169,16 @@ const Home = () => {
                         initial={{ opacity: 0, x: -30 }}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.8 }}
-                        className="max-w-4xl"
+                        className="max-w-5xl"
                     >
-                        <span className="inline-block py-1.5 px-4 rounded-full bg-brand-500/10 border border-brand-400/30 text-brand-200 text-sm font-bold tracking-widest uppercase mb-6 backdrop-blur-md shadow-lg">
+                        <span className="inline-block py-2 px-4 rounded-full bg-accent-500/20 border border-accent-500/30 text-accent-400 text-xs font-bold tracking-widest uppercase mb-8 backdrop-blur-md shadow-lg">
                             Premier Workforce Solutions
                         </span>
-                        <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-tight text-white mb-6 drop-shadow-2xl">
-                            End-to-End Recruitment & <br />
-                            <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-300 to-brand-100">
-                                Workforce Solutions
-                            </span> <br />
-                            for Growing Businesses
+                        <h1 className="text-5xl md:text-7xl lg:text-9xl font-extrabold leading-[1] text-white mb-8 tracking-tighter drop-shadow-2xl">
+                            The Engine of <br />
+                            <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-400 to-accent-600">
+                                Global Growth.
+                            </span>
                         </h1>
                     </motion.div>
 
@@ -197,17 +196,16 @@ const Home = () => {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, delay: 0.4 }}
-                        className="flex flex-col sm:flex-row gap-5"
+                        className="flex flex-col sm:flex-row gap-6"
                     >
-                        <button className="group relative bg-brand-600 text-white px-8 py-4 rounded-full font-bold overflow-hidden transition-all hover:scale-105 shadow-xl hover:shadow-brand-500/50">
-                            <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
-                            <span className="relative flex items-center gap-3">
-                                Hire Talent <Rocket className="w-5 h-5 group-hover:rotate-12 transition-transform" />
+                        <button className="group relative bg-brand-600 text-white px-10 py-5 rounded-full font-bold overflow-hidden transition-all hover:scale-105 shadow-2xl hover:shadow-brand-500/40">
+                            <span className="relative flex items-center gap-3 text-lg">
+                                Hire Talent <Rocket className="w-6 h-6 group-hover:rotate-12 transition-transform" />
                             </span>
                         </button>
 
-                        <button className="group bg-white/10 backdrop-blur-md text-white px-8 py-4 rounded-full font-bold border border-white/20 hover:bg-white hover:text-brand-900 transition-all hover:border-white shadow-lg">
-                            Talk to Our Team
+                        <button className="group bg-white/10 backdrop-blur-md text-white px-10 py-5 rounded-full font-bold border border-white/20 hover:bg-white hover:text-brand-900 transition-all hover:border-white shadow-xl text-lg">
+                            Talk to Us Today
                         </button>
                     </motion.div>
 
@@ -246,10 +244,10 @@ const Home = () => {
                                 transition={{ delay: idx * 0.1 }}
                                 className="group bg-white border border-slate-100 rounded-2xl p-8 hover:shadow-2xl transition-all hover:-translate-y-2"
                             >
-                                <div className="w-14 h-14 rounded-2xl bg-brand-50 flex items-center justify-center text-brand-600 mb-6 transition-all group-hover:bg-brand-600 group-hover:text-white shadow-sm font-bold">
+                                <div className="w-16 h-16 rounded-2xl bg-slate-50 flex items-center justify-center text-accent-500 mb-8 transition-all group-hover:bg-accent-600 group-hover:text-white shadow-sm font-bold">
                                     {item.icon}
                                 </div>
-                                <h3 className="text-xl font-bold text-slate-900 mb-3 group-hover:text-brand-600 transition-colors">
+                                <h3 className="text-2xl font-bold text-slate-900 mb-4 group-hover:text-brand-600 transition-colors tracking-tight">
                                     {item.title}
                                 </h3>
                                 <p className="text-slate-600 text-sm leading-relaxed">

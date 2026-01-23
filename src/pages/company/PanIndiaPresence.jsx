@@ -6,8 +6,12 @@ import {
     Share2,
     Building,
     Users,
-    CheckCircle
+    CheckCircle,
+    ArrowRight,
+    ShieldCheck,
+    Briefcase
 } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const RegionCard = ({ title, desc, img, delay }) => (
     <motion.div
@@ -15,17 +19,17 @@ const RegionCard = ({ title, desc, img, delay }) => (
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ delay, duration: 0.6 }}
-        className="group relative overflow-hidden rounded-3xl h-80 shadow-lg cursor-pointer"
+        className="group relative overflow-hidden rounded-[2.5rem] h-96 shadow-lg cursor-pointer border border-slate-100"
     >
         <img
             src={img}
             alt={title}
-            className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+            className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
-        <div className="absolute bottom-0 left-0 p-8 text-white">
-            <h3 className="text-2xl font-bold mb-2">{title}</h3>
-            <p className="text-slate-300 text-sm font-medium">{desc}</p>
+        <div className="absolute inset-0 bg-gradient-to-t from-brand-950 via-brand-950/40 to-transparent"></div>
+        <div className="absolute bottom-0 left-0 p-10 text-white w-full">
+            <h3 className="text-3xl font-bold mb-3 tracking-tight">{title}</h3>
+            <p className="text-slate-300 text-sm font-medium leading-relaxed group-hover:text-white transition-colors">{desc}</p>
         </div>
     </motion.div>
 );
@@ -39,10 +43,9 @@ const PanIndiaPresence = () => {
                     <img
                         src="https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2076&q=80"
                         alt="India Gate - Pan India"
-                        className="w-full h-full object-cover opacity-80"
+                        className="w-full h-full object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-b from-brand-950/90 via-slate-900/80 to-brand-950/90 mix-blend-multiply"></div>
-                    <div className="absolute inset-0 bg-black/20"></div>
+                    <div className="absolute inset-0 bg-brand-950/70"></div>
                 </div>
 
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
@@ -51,34 +54,36 @@ const PanIndiaPresence = () => {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8 }}
                     >
-                        <span className="inline-block py-1.5 px-4 rounded-full bg-orange-500/20 border border-orange-500/30 text-orange-300 text-sm font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
-                            Nationwide Network
+                        <span className="inline-block py-1 px-3 rounded-full bg-brand-800/50 border border-brand-700 text-brand-200 text-xs font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
+                            Nationwide Coverage
                         </span>
-                        <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight">
-                            Pan-India <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-white to-green-400">Reach</span>
+                        <h1 className="text-4xl md:text-8xl font-extrabold text-white mb-8 tracking-tight leading-[1.1]">
+                            Pan-India <br />
+                            <span className="text-accent-500">Service Network</span>
                         </h1>
-                        <p className="text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
-                            One partner. Multiple locations. Consistent workforce solutions across every major business hub in India.
+                        <p className="text-xl md:text-2xl text-slate-200 max-w-4xl mx-auto leading-relaxed font-light">
+                            One partner. Every hub. Consistent <span className="text-white font-medium">workforce solutions</span> across India's most critical business clusters.
                         </p>
                     </motion.div>
                 </div>
             </section>
 
             {/* Regions Grid */}
-            <section className="py-24 bg-white relative -mt-10 rounded-t-[3rem] z-20">
+            <section className="py-24 bg-white relative -mt-16 rounded-t-[4rem] z-20">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-16">
-                        <h2 className="text-3xl font-bold text-slate-900">Covering Every Hub</h2>
+                        <span className="text-accent-600 font-bold uppercase tracking-widest text-sm mb-4 block">Regional Depth</span>
+                        <h2 className="text-3xl md:text-5xl font-bold text-slate-900 tracking-tight">Our Focus Centers</h2>
                     </div>
-                    <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
                         <RegionCard
-                            title="Metro Cities"
+                            title="Metro Hubs"
                             desc="Delhi NCR, Mumbai, Bangalore, Hyderabad, Chennai, Kolkata"
                             img="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1527&q=80"
                             delay={0}
                         />
                         <RegionCard
-                            title="Tier-2 Growth Hubs"
+                            title="Tier-2 Growth"
                             desc="Pune, Ahmedabad, Jaipur, Indore, Chandigarh"
                             img="https://images.unsplash.com/photo-1599661046289-e31897846e41?ixlib=rb-4.0.3&auto=format&fit=crop&w=1527&q=80"
                             delay={0.1}
@@ -90,7 +95,7 @@ const PanIndiaPresence = () => {
                             delay={0.2}
                         />
                         <RegionCard
-                            title="Emerging Tech Parks"
+                            title="Tech Parks"
                             desc="Noida, Kochi, Trivandrum, Bhubaneswar"
                             img="https://images.unsplash.com/photo-1532009877282-3340270e0529?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
                             delay={0.3}
@@ -99,45 +104,59 @@ const PanIndiaPresence = () => {
                 </div>
             </section>
 
-            {/* Features / Why Us */}
+            {/* Features Section */}
             <section className="py-24 bg-slate-50">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="grid md:grid-cols-2 gap-16 items-center">
+                    <div className="grid lg:grid-cols-2 gap-16 items-center">
                         <div>
-                            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-6 leading-tight">
-                                Designed for <br /><span className="text-brand-600">Distributed Operations</span>
+                            <span className="text-accent-600 font-bold uppercase tracking-widest text-sm mb-4 block">Unified Delivery</span>
+                            <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-8 leading-tight tracking-tight">
+                                Built for <br /><span className="text-brand-600">Multi-Location Scaling</span>
                             </h2>
-                            <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-                                Managing workforce requirements across locations can be complex. CLink HR simplifies this by offering a unified delivery framework that combines local execution with central governance.
+                            <p className="text-xl text-slate-600 mb-10 leading-relaxed font-light">
+                                Managing talent across cities is complex. We simplify this with a <span className="text-accent-600 font-bold">single dashboard framework</span> that maintains quality standards everywhere.
                             </p>
 
-                            <ul className="space-y-6">
+                            <div className="space-y-6">
                                 {[
-                                    { t: "Centralized Requirement Management", d: "One dashboard for all your hiring needs." },
-                                    { t: "Hyper-Local Execution", d: "Recruiters who understand the regional talent pulse." },
-                                    { t: "Uniform Compliance", d: "Consistent policies and statutory adherence nationwide." }
+                                    { t: "Global Standard, Local Reach", d: "Recruiters who speak the local talent language with central control.", icon: Globe },
+                                    { t: "Uniform Compliance Guardrails", d: "Consistent statutory adherence across state borders.", icon: ShieldCheck },
+                                    { t: "Predictable Cost of Hire", d: "Standardized commercials regardless of region.", icon: Briefcase }
                                 ].map((item, i) => (
-                                    <li key={i} className="flex gap-4">
-                                        <div className="mt-1 bg-white p-2 rounded-lg shadow-sm border border-slate-100 h-fit">
-                                            <CheckCircle className="w-5 h-5 text-brand-500" />
+                                    <div key={i} className="flex gap-6 p-6 bg-white rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-md transition-all group">
+                                        <div className="w-12 h-12 bg-slate-50 rounded-xl flex items-center justify-center text-accent-500 shrink-0 group-hover:bg-accent-600 group-hover:text-white transition-colors">
+                                            <item.icon className="w-6 h-6" />
                                         </div>
                                         <div>
-                                            <h4 className="font-bold text-slate-900">{item.t}</h4>
-                                            <p className="text-slate-500 text-sm">{item.d}</p>
+                                            <h4 className="font-bold text-slate-900 text-lg">{item.t}</h4>
+                                            <p className="text-slate-500 text-sm font-light mt-1">{item.d}</p>
                                         </div>
-                                    </li>
+                                    </div>
                                 ))}
-                            </ul>
+                            </div>
                         </div>
                         <div className="relative">
-                            <div className="absolute inset-0 bg-brand-600 rounded-[2rem] rotate-3 opacity-10 blur-2xl"></div>
+                            <div className="absolute inset-0 bg-brand-200 rounded-[3rem] rotate-3 opacity-30"></div>
                             <img
                                 src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?ixlib=rb-4.0.3&auto=format&fit=crop&w=1742&q=80"
                                 alt="Pan India Connectivity"
-                                className="relative rounded-[2rem] shadow-2xl border-4 border-white"
+                                className="relative rounded-[3rem] shadow-2xl border-4 border-white"
                             />
                         </div>
                     </div>
+                </div>
+            </section>
+
+            {/* Bottom CTA */}
+            <section className="py-24 bg-white text-center">
+                <div className="max-w-4xl mx-auto px-4">
+                    <h2 className="text-4xl md:text-6xl font-extrabold text-slate-900 mb-8 tracking-tight italic">Your National <span className="text-accent-500">Growth Partner.</span></h2>
+                    <p className="text-xl text-slate-600 mb-12 leading-relaxed max-w-2xl mx-auto font-light">
+                        "Stop managing multiple vendors. Let CLink HR be your single point of accountability across India."
+                    </p>
+                    <Link to="/contact" className="bg-brand-600 text-white px-12 py-5 rounded-full font-bold hover:bg-brand-700 transition-all shadow-xl">
+                        Explore Our Network
+                    </Link>
                 </div>
             </section>
         </div>

@@ -59,10 +59,9 @@ const PayrollServices = () => {
                     <img
                         src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
                         alt="Financial Planning"
-                        className="w-full h-full object-cover opacity-80"
+                        className="w-full h-full object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-r from-brand-950 via-brand-950/90 to-black/60 mix-blend-multiply"></div>
-                    <div className="absolute inset-0 bg-black/40"></div>
+                    <div className="absolute inset-0 bg-brand-950/70"></div>
                 </div>
 
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -75,11 +74,12 @@ const PayrollServices = () => {
                         <span className="inline-block py-1 px-3 rounded-full bg-brand-600/20 border border-brand-500/30 text-brand-300 text-xs font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
                             Operational Excellence
                         </span>
-                        <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
-                            Simplified Payroll & <br /><span className="text-brand-400">HR Operations</span>
+                        <h1 className="text-4xl md:text-8xl font-extrabold text-white mb-8 tracking-tight leading-[1.1]">
+                            Payroll & <br />
+                            <span className="text-accent-500">HR Operations</span>
                         </h1>
-                        <p className="text-xl text-slate-300 leading-relaxed font-light mb-8">
-                            Ensure 100% compliance, timely processing, and complete accuracy for your distributed workforce.
+                        <p className="text-xl md:text-2xl text-slate-200 leading-relaxed font-light mb-10 max-w-2xl">
+                            Ensure <span className="text-white font-medium">100% compliance</span>, timely processing, and complete accuracy for your distributed workforce.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4">
                             <Link to="/contact/payroll-inquiry" className="bg-brand-600 text-white px-8 py-4 rounded-full font-bold hover:bg-brand-500 transition-all shadow-lg flex items-center justify-center gap-2">
@@ -94,10 +94,11 @@ const PayrollServices = () => {
             <section className="py-20 bg-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid md:grid-cols-2 gap-16 items-center">
-                        <div>
-                            <h2 className="text-3xl font-bold text-slate-900 mb-6">Why Payroll & HR Management Matters</h2>
-                            <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-                                Effective payroll and HR operations are critical for employee trust, statutory compliance, and business continuity. CLink HR helps organizations reduce administrative burden while maintaining process clarity and governance.
+                        <div className="lg:pr-12">
+                            <span className="text-accent-600 font-bold uppercase tracking-widest text-sm mb-4 block">Process Integrity</span>
+                            <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-8 leading-tight">Why Payroll & <br /><span className="text-brand-600">HR Management</span> Matters</h2>
+                            <p className="text-xl text-slate-600 mb-10 leading-relaxed font-light">
+                                Effective operations are critical for employee trust and <span className="text-accent-600 font-bold">statutory compliance</span>. CLink HR helps organizations reduce administrative burden while maintaining clarity.
                             </p>
                             <div className="grid grid-cols-2 gap-6 mt-8">
                                 {[
@@ -106,11 +107,11 @@ const PayrollServices = () => {
                                     { label: "Data Security Assurance", icon: FileText },
                                     { label: "Transparent Reporting", icon: BarChart3 }
                                 ].map((item, i) => (
-                                    <div key={i} className="flex items-center gap-3">
-                                        <div className="w-10 h-10 bg-brand-50 rounded-full flex items-center justify-center text-brand-600 shrink-0">
-                                            <item.icon className="w-5 h-5" />
+                                    <div key={i} className="flex items-center gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-100 shadow-sm hover:border-accent-200 transition-colors group">
+                                        <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-accent-500 shadow-sm shrink-0 group-hover:bg-accent-600 group-hover:text-white transition-colors">
+                                            <item.icon className="w-6 h-6" />
                                         </div>
-                                        <span className="font-bold text-slate-800 text-sm">{item.label}</span>
+                                        <span className="font-bold text-slate-800 text-sm leading-tight">{item.label}</span>
                                     </div>
                                 ))}
                             </div>
@@ -158,6 +159,7 @@ const PayrollServices = () => {
                             description="Structured HR support to simplify workforce administration and employee lifecycle management."
                             benefits={["Employee lifecycle coordination", "Attendance & leave management", "Policy alignment guidance", "Ongoing operational assistance"]}
                             icon={FileText}
+                            link="/services/payroll/hr-operations"
                         />
                     </div>
                 </div>

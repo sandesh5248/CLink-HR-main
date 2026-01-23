@@ -56,9 +56,9 @@ const Navbar = () => {
             ))}
           </div>
           <div className="hidden lg:flex items-center">
-            <button className="bg-brand-500 text-white px-6 py-2.5 rounded-full font-bold text-xs hover:bg-brand-600 transition-all shadow-md hover:shadow-lg whitespace-nowrap">
-              Get Started
-            </button>
+            <Link to="/contact/hire-talent" className="bg-brand-600 text-white px-8 py-3 rounded-full font-bold text-sm tracking-tight hover:bg-brand-500 transition-all shadow-lg hover:shadow-brand-500/20 active:scale-95 flex items-center gap-2 group">
+              Get Started <span className="group-hover:translate-x-1 transition-transform">→</span>
+            </Link>
           </div>
           <div className="lg:hidden flex items-center">
             <button onClick={() => setIsOpen(!isOpen)} className="text-slate-600 hover:text-brand-500 p-2">

@@ -5,55 +5,45 @@ import {
     MapPin,
     Clock,
     Search,
-    Send,
     Star,
     Heart,
     Coffee,
     Monitor,
-    Zap,
     Users,
-    ArrowRight
+    ArrowRight,
+    Zap
 } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
-const JobCard = ({ title, location, type, department, onApply, delay }) => (
+const JobCard = ({ title, location, type, department, delay }) => (
     <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ delay, duration: 0.5 }}
-        whileHover={{ y: -5 }}
-        className="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl transition-all group relative overflow-hidden"
+        className="bg-white p-8 rounded-[2.5rem] border border-slate-100 shadow-sm hover:shadow-2xl transition-all group relative overflow-hidden flex flex-col h-full"
     >
-        <div className="absolute top-0 right-0 w-24 h-24 bg-brand-50 rounded-bl-[4rem] -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+        <div className="relative z-10 flex-grow">
+            <span className="inline-block px-4 py-1.5 bg-brand-50 text-brand-600 text-xs font-bold rounded-full mb-6 border border-brand-100 uppercase tracking-widest">
+                {department}
+            </span>
+            <h3 className="text-2xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors mb-4 leading-tight">
+                {title}
+            </h3>
 
-        <div className="relative z-10">
-            <div className="flex justify-between items-start mb-4">
-                <div>
-                    <span className="inline-block px-3 py-1 bg-brand-50 text-brand-600 text-xs font-bold rounded-full mb-3 border border-brand-100">
-                        {department}
-                    </span>
-                    <h3 className="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors">
-                        {title}
-                    </h3>
+            <div className="flex flex-wrap items-center gap-3 text-slate-500 text-sm mb-8">
+                <div className="flex items-center gap-2 bg-slate-50 px-4 py-2 rounded-xl">
+                    <MapPin className="w-4 h-4 text-accent-500" /> {location}
+                </div>
+                <div className="flex items-center gap-2 bg-slate-50 px-4 py-2 rounded-xl">
+                    <Clock className="w-4 h-4 text-accent-500" /> {type}
                 </div>
             </div>
-
-            <div className="flex flex-wrap items-center gap-4 text-slate-500 text-sm mb-6">
-                <div className="flex items-center gap-1.5 bg-slate-50 px-3 py-1.5 rounded-lg">
-                    <MapPin className="w-3.5 h-3.5" /> {location}
-                </div>
-                <div className="flex items-center gap-1.5 bg-slate-50 px-3 py-1.5 rounded-lg">
-                    <Clock className="w-3.5 h-3.5" /> {type}
-                </div>
-            </div>
-
-            <button
-                onClick={onApply}
-                className="w-full py-3 rounded-xl border-2 border-slate-100 text-slate-600 font-bold hover:bg-brand-600 hover:text-white hover:border-brand-600 transition-all flex items-center justify-center gap-2 group/btn"
-            >
-                View Details <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
-            </button>
         </div>
+
+        <button className="w-full py-4 rounded-2xl bg-white border-2 border-slate-100 text-slate-600 font-bold hover:bg-brand-600 hover:text-white hover:border-brand-600 transition-all flex items-center justify-center gap-2 group/btn mt-auto">
+            View Details <ArrowRight className="w-5 h-5 group-hover/btn:translate-x-1 transition-transform" />
+        </button>
     </motion.div>
 );
 
@@ -75,10 +65,9 @@ const Careers = () => {
                     <img
                         src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80"
                         alt="Indian Office Culture"
-                        className="w-full h-full object-cover opacity-80"
+                        className="w-full h-full object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-brand-950 via-brand-900/80 to-brand-950/60 mix-blend-multiply"></div>
-                    <div className="absolute inset-0 bg-black/30"></div>
+                    <div className="absolute inset-0 bg-brand-950/70"></div>
                 </div>
 
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
@@ -87,144 +76,113 @@ const Careers = () => {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8 }}
                     >
-                        <span className="inline-block py-1.5 px-4 rounded-full bg-brand-800/50 border border-brand-700 text-brand-200 text-sm font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
+                        <span className="inline-block py-1 px-3 rounded-full bg-brand-800/50 border border-brand-700 text-brand-200 text-xs font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
                             Join Our Journey
                         </span>
-                        <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-6 tracking-tight">
-                            Build the <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-300 to-white">Future of Work</span>
+                        <h1 className="text-4xl md:text-8xl font-extrabold text-white mb-8 tracking-tight leading-[1.1]">
+                            Build the <br />
+                            <span className="text-accent-500">Future of Work.</span>
                         </h1>
-                        <p className="text-xl text-slate-300 max-w-2xl mx-auto font-light leading-relaxed">
-                            At CLink HR, we don't just hire people; we empower them to shape the careers of thousands of others.
+                        <p className="text-xl md:text-2xl text-slate-200 max-w-3xl mx-auto font-light leading-relaxed mb-10">
+                            At CLink HR, we don't just hire people; we empower them to shape the <span className="text-white font-medium">careers of thousands</span>.
                         </p>
 
-                        <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-                            <button onClick={() => document.getElementById('openings').scrollIntoView({ behavior: 'smooth' })} className="bg-brand-600 text-white px-8 py-4 rounded-full font-bold hover:bg-brand-500 transition-all shadow-lg hover:shadow-brand-500/30 flex items-center justify-center gap-2">
+                        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                            <button onClick={() => document.getElementById('openings').scrollIntoView({ behavior: 'smooth' })} className="bg-brand-600 text-white px-10 py-4 rounded-full font-bold hover:bg-brand-500 transition-all shadow-xl flex items-center justify-center gap-2">
                                 View Openings <Briefcase className="w-5 h-5" />
-                            </button>
-                            <button className="bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-full font-bold hover:bg-white hover:text-brand-900 transition-all flex items-center justify-center gap-2">
-                                Life at CLink <Users className="w-5 h-5" />
                             </button>
                         </div>
                     </motion.div>
                 </div>
             </section>
 
-            {/* Why Join Us Grid */}
-            <section className="py-24 bg-white relative">
+            {/* Why Join Us */}
+            <section className="py-24 bg-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-16">
-                        <span className="text-brand-600 font-bold uppercase tracking-widest text-sm">Employee Value Proposition</span>
-                        <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2">Why Join CLink HR?</h2>
+                        <span className="text-brand-600 font-bold uppercase tracking-widest text-sm mb-4 block">Employee Value</span>
+                        <h2 className="text-3xl md:text-5xl font-bold text-slate-900 tracking-tight">Why CLink HR?</h2>
                     </div>
 
-                    <div className="grid md:grid-cols-4 gap-6">
+                    <div className="grid md:grid-cols-4 gap-8">
                         {[
-                            { title: "Growth & Learning", text: "Continuous training and mentorship programs.", icon: Star, color: "bg-yellow-50 text-yellow-600" },
-                            { title: "Inclusive Culture", text: "A diverse workplace that values every voice.", icon: Heart, color: "bg-rose-50 text-rose-600" },
-                            { title: "Smart Workspaces", text: "Modern tools and flexible working options.", icon: Monitor, color: "bg-blue-50 text-blue-600" },
-                            { title: "Rewards & Fun", text: "Competitive pay, incentives, and team outings.", icon: Coffee, color: "bg-purple-50 text-purple-600" },
+                            { title: "Scale & Impact", text: "Shape workforce models for India's biggest brands.", icon: Zap },
+                            { title: "Inclusive DNA", text: "A culture built on trust, transparency, and empathy.", icon: Heart },
+                            { title: "Modern Work", text: "Agile processes and flexible working environments.", icon: Monitor },
+                            { title: "Merit Driven", text: "Competitive rewards for those who deliver excellence.", icon: Star },
                         ].map((perk, i) => (
-                            <motion.div
-                                key={i}
-                                whileHover={{ y: -8 }}
-                                className="text-left p-8 bg-white rounded-3xl border border-slate-100 shadow-lg hover:shadow-xl transition-all group"
-                            >
-                                <div className={`w-14 h-14 ${perk.color} rounded-2xl flex items-center justify-center mb-6 text-xl transition-transform group-hover:scale-110`}>
+                            <div key={i} className="bg-slate-50 p-10 rounded-[2.5rem] border border-slate-100 hover:shadow-xl transition-all group">
+                                <div className="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-8 text-accent-500 shadow-sm group-hover:bg-accent-600 group-hover:text-white transition-all">
                                     <perk.icon className="w-7 h-7" strokeWidth={1.5} />
                                 </div>
-                                <h3 className="text-lg font-bold text-slate-900 mb-3">{perk.title}</h3>
-                                <p className="text-slate-600 leading-relaxed text-sm">{perk.text}</p>
-                            </motion.div>
+                                <h3 className="text-xl font-bold text-slate-900 mb-4">{perk.title}</h3>
+                                <p className="text-slate-600 leading-relaxed font-light text-sm">{perk.text}</p>
+                            </div>
                         ))}
                     </div>
                 </div>
             </section>
 
-            {/* Life at CLink Image Grid */}
+            {/* Life at CLink */}
             <section className="py-24 bg-slate-50">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="grid lg:grid-cols-2 gap-12 items-center mb-12">
+                    <div className="grid lg:grid-cols-2 gap-16 items-center mb-16">
                         <div>
-                            <span className="text-brand-600 font-bold uppercase tracking-widest text-sm">Our Culture</span>
-                            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2 mb-6">Life at CLink</h2>
-                            <p className="text-lg text-slate-600 leading-relaxed">
-                                We work hard, celebrate wins, and support each other. From intense brainstorming sessions to fun Fridays, life at CLink is never dull.
+                            <span className="text-accent-600 font-bold uppercase tracking-widest text-sm mb-4 block">Workplace Culture</span>
+                            <h2 className="text-4xl md:text-6xl font-bold text-slate-900 tracking-tight leading-tight">Life Inside <span className="text-brand-600">CLink.</span></h2>
+                            <p className="text-xl text-slate-600 leading-relaxed font-light mt-6">
+                                We celebrate wins, embrace challenges, and support each other. Life at CLink is defined by <span className="text-accent-600 font-bold">ownership and momentum</span>.
                             </p>
                         </div>
-                        <div className="flex gap-4 justify-end">
-                            <div className="text-center px-6 py-4 bg-white rounded-2xl shadow-sm border border-slate-100">
-                                <span className="block text-3xl font-bold text-brand-600">4.8</span>
-                                <span className="text-sm text-slate-500 font-medium">Glassdoor Rating</span>
+                        <div className="flex gap-6 justify-end">
+                            <div className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
+                                <span className="block text-4xl font-extrabold text-brand-600">4.8</span>
+                                <span className="text-sm text-slate-500 font-bold uppercase tracking-widest">Glassdoor</span>
                             </div>
-                            <div className="text-center px-6 py-4 bg-white rounded-2xl shadow-sm border border-slate-100">
-                                <span className="block text-3xl font-bold text-brand-600">92%</span>
-                                <span className="text-sm text-slate-500 font-medium">Retention Rate</span>
+                            <div className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
+                                <span className="block text-4xl font-extrabold text-brand-600">92%</span>
+                                <span className="text-sm text-slate-500 font-bold uppercase tracking-widest">Retention</span>
                             </div>
                         </div>
                     </div>
 
-                    <div className="grid grid-cols-2 md:grid-cols-4 grid-rows-2 gap-4 h-[500px]">
-                        <div className="col-span-2 row-span-2 relative rounded-3xl overflow-hidden group">
-                            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Team" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
-                            <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-6 flex items-end">
-                                <span className="text-white font-bold text-lg">Team Collaborations</span>
-                            </div>
+                    <div className="grid md:grid-cols-4 gap-4 h-[600px]">
+                        <div className="md:col-span-2 md:row-span-2 relative rounded-[3rem] overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Team" className="w-full h-full object-cover" />
                         </div>
-                        <div className="col-span-1 row-span-1 relative rounded-3xl overflow-hidden group">
-                            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1632&q=80" alt="Meeting" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                        <div className="relative rounded-[2.5rem] overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1632&q=80" alt="Meeting" className="w-full h-full object-cover" />
                         </div>
-                        <div className="col-span-1 row-span-1 relative rounded-3xl overflow-hidden group">
-                            <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Office" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                        <div className="relative rounded-[2.5rem] overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Office" className="w-full h-full object-cover" />
                         </div>
-                        <div className="col-span-2 row-span-1 relative rounded-3xl overflow-hidden group">
-                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Brainstorming" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
-                            <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-6 flex items-end">
-                                <span className="text-white font-bold text-lg">Brainstorming Sessions</span>
-                            </div>
+                        <div className="md:col-span-2 relative rounded-[2.5rem] overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Brainstorming" className="w-full h-full object-cover" />
                         </div>
                     </div>
                 </div>
             </section>
 
-            {/* Job Listings with Search */}
+            {/* Job Listings */}
             <section className="py-24 bg-white" id="openings">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="bg-brand-900 rounded-[3rem] p-10 md:p-16 mb-16 text-center shadow-2xl relative overflow-hidden">
-                        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-10"></div>
-                        <div className="relative z-10">
-                            <h2 className="text-3xl md:text-5xl font-extrabold text-white mb-6">Find Your Next Role</h2>
-                            <p className="text-brand-100 mb-10 text-lg">Search through our latest openings and find the perfect fit.</p>
-
-                            <div className="relative max-w-2xl mx-auto">
-                                <Search className="absolute left-6 top-1/2 transform -translate-y-1/2 text-slate-400 w-6 h-6" />
-                                <input
-                                    type="text"
-                                    placeholder="Search by role, skill, or location..."
-                                    className="w-full pl-16 pr-6 py-5 rounded-full border-none bg-white text-slate-800 focus:outline-none focus:ring-4 focus:ring-brand-500/30 text-lg shadow-lg"
-                                />
-                                <button className="absolute right-2 top-2 bottom-2 bg-brand-600 text-white px-6 rounded-full font-bold hover:bg-brand-700 transition-all">
-                                    Search
-                                </button>
-                            </div>
+                    <div className="bg-brand-950 rounded-[4rem] p-12 md:p-20 mb-20 text-center shadow-2xl relative overflow-hidden group">
+                        <div className="absolute top-0 right-0 w-96 h-96 bg-accent-500 rounded-full blur-[100px] opacity-10 group-hover:opacity-20 transition-all"></div>
+                        <h2 className="text-4xl md:text-6xl font-bold text-white mb-8 tracking-tight">Find Your Next <span className="text-accent-500">Mission.</span></h2>
+                        <div className="relative max-w-2xl mx-auto">
+                            <Search className="absolute left-6 top-1/2 transform -translate-y-1/2 text-slate-400 w-6 h-6" />
+                            <input
+                                type="text"
+                                placeholder="Search by role or location..."
+                                className="w-full pl-16 pr-8 py-5 rounded-full border-none bg-white text-slate-800 focus:outline-none focus:ring-4 focus:ring-accent-500/20 text-lg shadow-xl"
+                            />
                         </div>
                     </div>
 
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {jobs.map((job, idx) => (
-                            <JobCard
-                                key={job.id}
-                                {...job}
-                                delay={idx * 0.1}
-                                onApply={() => alert(`Applying for ${job.title}`)}
-                            />
+                        {jobs.map((job) => (
+                            <JobCard key={job.id} {...job} delay={job.id * 0.1} />
                         ))}
-                    </div>
-
-                    <div className="mt-20 text-center">
-                        <p className="text-slate-500 mb-4 font-medium">Don't see a relevant opening?</p>
-                        <button className="text-brand-600 font-extrabold text-lg border-b-2 border-brand-200 hover:border-brand-600 hover:text-brand-800 transition-all pb-1 inline-flex items-center gap-2">
-                            Detail Application Form <ArrowRight className="w-5 h-5" />
-                        </button>
                     </div>
                 </div>
             </section>

@@ -38,7 +38,7 @@ const Footer = () => {
           <div className="lg:col-span-2 grid grid-cols-2 sm:grid-cols-3 gap-8">
             {Object.entries(FOOTER_LINKS).map(([title, links]) => (
               <div key={title}>
-                <h3 className="text-brand-500 font-bold uppercase tracking-wider text-xs mb-6">{title}</h3>
+                <h3 className="text-accent-500 font-bold uppercase tracking-widest text-[10px] mb-6">{title}</h3>
                 <ul className="space-y-3">
                   {links.map((link) => (
                     <li key={link.label}>
@@ -57,19 +57,19 @@ const Footer = () => {
 
           {/* Contact / Newsletter Column */}
           <div className="space-y-6">
-            <h3 className="text-brand-500 font-bold uppercase tracking-wider text-xs">Reach Us</h3>
+            <h3 className="text-accent-500 font-bold uppercase tracking-widest text-[10px]">Reach Us</h3>
             <ul className="space-y-4">
               <li className="flex items-start space-x-3 text-sm text-slate-400">
-                <MapPin size={18} className="text-brand-500 shrink-0 mt-0.5" />
-                <span>123 Business Park, Tech City,<br />New Delhi, India 110001</span>
+                <MapPin size={18} className="text-accent-500 shrink-0 mt-0.5" />
+                <span>Plot No 14, Sector 44,<br />Gurgaon, Haryana 122003, India</span>
               </li>
               <li className="flex items-center space-x-3 text-sm text-slate-400">
-                <Phone size={18} className="text-brand-500 shrink-0" />
-                <span>+91 98765 43210</span>
+                <Phone size={18} className="text-accent-500 shrink-0" />
+                <span>+91 0124 400 1234</span>
               </li>
               <li className="flex items-center space-x-3 text-sm text-slate-400">
-                <Mail size={18} className="text-brand-500 shrink-0" />
-                <span>contact@clinkhr.com</span>
+                <Mail size={18} className="text-accent-500 shrink-0" />
+                <span>hello@clinkhr.com</span>
               </li>
             </ul>
 

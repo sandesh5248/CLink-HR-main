@@ -34,16 +34,17 @@ export const NAVIGATION = [
           { label: 'End-to-End Payroll', path: '/services/payroll/end-to-end-payroll' },
           { label: 'Third-Party Payroll', path: '/services/payroll/third-party-payroll' },
           { label: 'Statutory Compliance', path: '/services/payroll/statutory-compliance' },
-          { label: 'HR Operations Support', path: '/services/payroll#operations' }
+          { label: 'HR Operations Support', path: '/services/payroll/hr-operations' }
         ]
       },
       {
         label: 'Other HR Services',
         path: '/services/other',
         children: [
-          { label: 'HR Policy Setup', path: '/services/other#policy' },
-          { label: 'Background Verification', path: '/services/other#bgv' },
-          { label: 'HR Audit Services', path: '/services/other/hr-audit' }
+          { label: 'HR Policy Setup', path: '/services/other/hr-policy' },
+          { label: 'Background Verification', path: '/services/other/background-verification' },
+          { label: 'HR Audit Services', path: '/services/other/hr-audit' },
+          { label: 'HR Advisory Services', path: '/services/other/hr-advisory' }
         ]
       }
     ]
