@@ -41,13 +41,13 @@ const Footer = () => {
                 <h3 className="text-brand-500 font-bold uppercase tracking-wider text-xs mb-6">{title}</h3>
                 <ul className="space-y-3">
                   {links.map((link) => (
-                    <li key={link}>
-                      <a
-                        href={`#${link.toLowerCase().replace(/ /g, '-')}`}
+                    <li key={link.label}>
+                      <Link
+                        to={link.path}
                         className="text-slate-400 hover:text-brand-400 transition-colors text-sm hover:translate-x-1 duration-300 inline-block"
                       >
-                        {link}
-                      </a>
+                        {link.label}
+                      </Link>
                     </li>
                   ))}
                 </ul>

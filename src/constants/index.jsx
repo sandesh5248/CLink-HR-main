@@ -1,151 +1,174 @@
 export const NAVIGATION = [
   {
     label: 'Company',
-    path: '/#company',
+    path: '/company/about',
     children: [
       {
         label: 'About Us',
-        path: '/#about',
+        path: '/company/about',
         children: [
-          { label: 'About CLink HR', path: '/#about-clink' },
-          { label: 'Vision & Mission', path: '/#vision-mission' },
-          { label: 'Founder’s Message', path: '/#founder-message' },
-          { label: 'Our Approach', path: '/#our-approach' },
-          { label: 'Pan-India Presence', path: '/#pan-india' }
+          { label: 'About CLink HR', path: '/company/about' },
+          { label: 'Vision & Mission', path: '/company/vision-mission' },
+          { label: 'Founder’s Message', path: '/company/founder-message' },
+          { label: 'Our Approach', path: '/company/our-approach' },
+          { label: 'Pan-India Presence', path: '/company/pan-india' }
         ]
       },
-      { label: 'Careers at CLink HR', path: '/#careers-clink' },
-      { label: 'Blog / Insights', path: '/#blog' },
-      { label: 'FAQs – Clients', path: '/#faqs-clients' },
-      { label: 'FAQs – Partners', path: '/#faqs-partners' },
-      { label: 'Case Studies', path: '/#case-studies' }
+      { label: 'Careers at CLink HR', path: '/company/careers' },
+      { label: 'Blog / Insights', path: '/resources/blog' },
+      { label: 'FAQs – Clients', path: '/resources/faqs-clients' },
+      { label: 'FAQs – Partners', path: '/resources/faqs-partners' },
+      { label: 'Case Studies', path: '/resources/case-studies' }
     ]
   },
   {
     label: 'Services',
-    path: '/#services',
+    path: '/services/recruitment',
     children: [
       {
         label: 'Recruitment Services',
-        path: '/#recruitment-services',
+        path: '/services/recruitment',
         children: [
-          { label: 'Permanent Hiring', path: '/#permanent-hiring' },
-          { label: 'Contract Staffing', path: '/#contract-staffing' },
-          { label: 'Bulk / Volume Hiring', path: '/bulk-hiring' },
-          { label: 'Executive Search', path: '/#executive-search' }
+          { label: 'Permanent Hiring', path: '/services/recruitment#permanent' },
+          { label: 'Contract Staffing', path: '/services/recruitment#contract' },
+          { label: 'Bulk / Volume Hiring', path: '/services/recruitment#hiring' },
+          { label: 'Executive Search', path: '/services/recruitment#executive' }
         ]
       },
       {
         label: 'Payroll & HR Services',
-        path: '/#payroll-hr-services',
+        path: '/services/payroll',
         children: [
-          { label: 'End-to-End Payroll', path: '/#end-to-end-payroll' },
-          { label: 'Third-Party Payroll', path: '/#third-party-payroll' },
-          { label: 'Statutory Compliance', path: '/#statutory-compliance' },
-          { label: 'HR Operations Support', path: '/#hr-operations-support' }
+          { label: 'End-to-End Payroll', path: '/services/payroll#end-to-end' },
+          { label: 'Third-Party Payroll', path: '/services/payroll#third-party' },
+          { label: 'Statutory Compliance', path: '/services/payroll#compliance' },
+          { label: 'HR Operations Support', path: '/services/payroll#operations' }
         ]
       },
       {
         label: 'Other HR Services',
-        path: '/#other-hr-services',
+        path: '/services/other',
         children: [
-          { label: 'HR Policy Setup', path: '/#hr-policy-setup' },
-          { label: 'Background Verification', path: '/#background-verification' },
-          { label: 'HR Audit Services', path: '/#hr-audit-services' }
+          { label: 'HR Policy Setup', path: '/services/other#policy' },
+          { label: 'Background Verification', path: '/services/other#bgv' },
+          { label: 'HR Audit Services', path: '/services/other#audit' }
         ]
       }
     ]
   },
   {
     label: 'Solutions',
-    path: '/#solutions',
+    path: '/solutions/hiring',
     children: [
       {
         label: 'Hiring Solutions',
-        path: '/#hiring-solutions',
+        path: '/solutions/hiring',
         children: [
-          { label: 'IT Hiring Solutions', path: '/#it-hiring-solutions' },
-          { label: 'Non-IT Hiring Solutions', path: '/#non-it-hiring-solutions' },
-          { label: 'Startup Hiring Solutions', path: '/#startup-hiring-solutions' },
-          { label: 'Enterprise Hiring Solutions', path: '/#enterprise-hiring-solutions' },
-          { label: 'Fast Closure Hiring Model', path: '/#fast-closure-hiring' }
+          { label: 'IT Hiring Solutions', path: '/solutions/hiring#it' },
+          { label: 'Non-IT Hiring Solutions', path: '/solutions/hiring#non-it' },
+          { label: 'Startup Hiring Solutions', path: '/solutions/hiring#startup' },
+          { label: 'Enterprise Hiring Solutions', path: '/solutions/hiring#enterprise' },
+          { label: 'Fast Closure Hiring Model', path: '/solutions/hiring#fast-closure' }
         ]
       },
       {
         label: 'Workforce Solutions',
-        path: '/#workforce-solutions',
+        path: '/solutions/workforce',
         children: [
-          { label: 'Contract Workforce Management', path: '/#contract-workforce' },
-          { label: 'Third-Party Payroll Solutions', path: '/#third-party-payroll-solutions' },
-          { label: 'Multi-Location Workforce Solutions', path: '/#multi-location-workforce' }
+          { label: 'Contract Workforce Management', path: '/solutions/workforce#contract' },
+          { label: 'Third-Party Payroll Solutions', path: '/solutions/workforce#payroll' },
+          { label: 'Multi-Location Workforce Solutions', path: '/solutions/workforce#multi-location' }
         ]
       },
       {
         label: 'Business HR Solutions',
-        path: '/#business-hr-solutions',
+        path: '/solutions/business-hr',
         children: [
-          { label: 'Scalable HR Model', path: '/#scalable-hr-model' },
-          { label: 'Compliance-Ready HR Solutions', path: '/#compliance-ready-hr' },
-          { label: 'Cost-Optimized HR Solutions', path: '/#cost-optimized-hr' }
+          { label: 'Scalable HR Model', path: '/solutions/business-hr#scalable' },
+          { label: 'Compliance-Ready HR Solutions', path: '/solutions/business-hr#compliance' },
+          { label: 'Cost-Optimized HR Solutions', path: '/solutions/business-hr#cost' }
         ]
       }
     ]
   },
   {
     label: 'Industries',
-    path: '/#industries',
+    path: '/industries',
     children: [
-      { label: 'IT & Software', path: '/#it-software' },
-      { label: 'Manufacturing', path: '/#manufacturing' },
-      { label: 'Healthcare', path: '/#healthcare' },
-      { label: 'Retail & E-Commerce', path: '/#retail-ecommerce' },
-      { label: 'Logistics & Supply Chain', path: '/#logistics-supply-chain' },
-      { label: 'BFSI', path: '/#bfsi' },
-      { label: 'Education', path: '/#education' },
-      { label: 'Startups', path: '/#startups' }
+      { label: 'IT & Software', path: '/industries/it-software' },
+      { label: 'Manufacturing', path: '/industries/manufacturing' },
+      { label: 'Healthcare', path: '/industries/healthcare' },
+      { label: 'Retail & E-Commerce', path: '/industries/retail-ecommerce' },
+      { label: 'Logistics & Supply Chain', path: '/industries/logistics' },
+      { label: 'BFSI', path: '/industries/bfsi' },
+      { label: 'Education', path: '/industries/education' },
+      { label: 'Startups', path: '/industries/startups' }
     ]
   },
   {
     label: 'How It Works',
-    path: '/#how-it-works',
+    path: '/how-it-works',
     children: [
-      { label: 'Our Delivery Model', path: '/#delivery-model' },
-      { label: 'IPP Partner Network', path: '/#ipp-partner-network' },
-      { label: 'Quality & SLA Framework', path: '/#quality-sla-framework' },
-      { label: 'Technology Platform (Zryoss)', path: '/#technology-platform' },
-      { label: 'Requirement Distribution System', path: '/#requirement-distribution-system' }
+      { label: 'Our Delivery Model', path: '/how-it-works#delivery' },
+      { label: 'IPP Partner Network', path: '/how-it-works#ipp' },
+      { label: 'Quality & SLA Framework', path: '/how-it-works#quality' },
+      { label: 'Technology Platform (Zryoss)', path: '/how-it-works#tech' },
+      { label: 'Requirement Distribution System', path: '/how-it-works#distribution' }
     ]
   },
   {
     label: 'Partners',
-    path: '/#partners',
+    path: '/partners',
     children: [
-      { label: 'IPP Partner Program', path: '/#ipp-partner-program' },
-      { label: 'Who Can Become an IPP', path: '/#who-can-become-ipp' },
-      { label: 'Why Join as an IPP', path: '/#why-join-ipp' },
-      { label: 'How IPP Model Works', path: '/#how-ipp-works' },
-      { label: 'IPP Onboarding Process', path: '/#ipp-onboarding' },
-      { label: 'IPP Earnings & Payout Model', path: '/#ipp-earnings' },
-      { label: 'Become an IPP Partner', path: '/#become-ipp-partner' }
+      { label: 'IPP Partner Program', path: '/partners#program' },
+      { label: 'Who Can Become an IPP', path: '/partners#who' },
+      { label: 'Why Join as an IPP', path: '/partners#why' },
+      { label: 'How IPP Model Works', path: '/partners#how' },
+      { label: 'IPP Onboarding Process', path: '/partners#onboarding' },
+      { label: 'IPP Earnings & Payout Model', path: '/partners#earnings' },
+      { label: 'Become an IPP Partner', path: '/partners#join' }
     ]
   },
   {
     label: 'Contact',
-    path: '/#contact',
+    path: '/contact',
     children: [
-      { label: 'Contact Us', path: '/#contact-us' },
-      { label: 'Hire Talent', path: '/#hire-talent' },
-      { label: 'Payroll Inquiry', path: '/#payroll-inquiry' },
-      { label: 'Partner Inquiry', path: '/#partner-inquiry' },
-      { label: 'Support', path: '/#support' }
+      { label: 'Contact Us', path: '/contact' },
+      { label: 'Hire Talent', path: '/contact/hire-talent' },
+      { label: 'Payroll Inquiry', path: '/contact/payroll-inquiry' },
+      { label: 'Partner Inquiry', path: '/contact/partner-inquiry' },
+      { label: 'Support', path: '/contact/support' }
     ]
   }
 ];
 
 export const FOOTER_LINKS = {
-  company: ['About CLink HR', 'Services', 'Industries', 'How It Works', 'Careers'],
-  solutions: ['Recruitment Services', 'Payroll Services', 'Compliance Support', 'HR Advisory'],
-  partners: ['Partner Program', 'IPP Model', 'Partner Onboarding'],
-  resources: ['Blog', 'FAQs – Clients', 'FAQs – Partners'],
-  legal: ['Privacy Policy', 'Terms & Conditions', 'Refund & Cancellation']
+  company: [
+    { label: 'About CLink HR', path: '/company/about' },
+    { label: 'Services', path: '/services/recruitment' },
+    { label: 'Industries', path: '/industries' },
+    { label: 'How It Works', path: '/how-it-works' },
+    { label: 'Careers', path: '/company/careers' }
+  ],
+  solutions: [
+    { label: 'Recruitment Services', path: '/services/recruitment' },
+    { label: 'Payroll Services', path: '/services/payroll' },
+    { label: 'Compliance Support', path: '/services/payroll#compliance' },
+    { label: 'HR Advisory', path: '/services/other' }
+  ],
+  partners: [
+    { label: 'Partner Program', path: '/partners' },
+    { label: 'IPP Model', path: '/partners#ipp' },
+    { label: 'Partner Onboarding', path: '/partners#onboarding' }
+  ],
+  resources: [
+    { label: 'Blog', path: '/resources/blog' },
+    { label: 'FAQs – Clients', path: '/resources/faqs-clients' },
+    { label: 'FAQs – Partners', path: '/resources/faqs-partners' }
+  ],
+  legal: [
+    { label: 'Privacy Policy', path: '/legal/privacy' },
+    { label: 'Terms & Conditions', path: '/legal/terms' },
+    { label: 'Refund & Cancellation', path: '/legal/refund' }
+  ]
 };

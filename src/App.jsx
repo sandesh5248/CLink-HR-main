@@ -4,7 +4,44 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 
-import BulkHiring from './pages/BulkHiring';
+import AboutUs from './pages/company/AboutUs';
+import VisionMission from './pages/company/VisionMission';
+import FounderMessage from './pages/company/FounderMessage';
+import OurApproach from './pages/company/OurApproach';
+import PanIndiaPresence from './pages/company/PanIndiaPresence';
+
+import Careers from './pages/company/Careers';
+import Blog from './pages/resources/Blog';
+import FAQsClients from './pages/resources/FAQsClients';
+import FAQsPartners from './pages/resources/FAQsPartners';
+import CaseStudies from './pages/resources/CaseStudies';
+
+import RecruitmentServices from './pages/services/RecruitmentServices';
+import PayrollServices from './pages/services/PayrollServices';
+import OtherHRServices from './pages/services/OtherHRServices';
+
+import HiringSolutions from './pages/solutions/HiringSolutions';
+import WorkforceSolutions from './pages/solutions/WorkforceSolutions';
+import BusinessHRSolutions from './pages/solutions/BusinessHRSolutions';
+
+import Industries from './pages/industries/Index';
+import ITSoftware from './pages/industries/ITSoftware';
+import Manufacturing from './pages/industries/Manufacturing';
+import Healthcare from './pages/industries/Healthcare';
+import RetailEcommerce from './pages/industries/RetailEcommerce';
+import Logistics from './pages/industries/Logistics';
+import BFSI from './pages/industries/BFSI';
+import Education from './pages/industries/Education';
+import Startups from './pages/industries/Startups';
+
+import HowItWorks from './pages/HowItWorks';
+import Partners from './pages/Partners';
+
+import ContactUs from './pages/contact/ContactUs';
+import HireTalent from './pages/contact/HireTalent';
+import PayrollInquiry from './pages/contact/PayrollInquiry';
+import PartnerInquiry from './pages/contact/PartnerInquiry';
+import Support from './pages/contact/Support';
 
 const App = () => {
   return (
@@ -14,7 +51,44 @@ const App = () => {
       <main className="flex-grow">
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/bulk-hiring" element={<BulkHiring />} />
+          <Route path="/company/about" element={<AboutUs />} />
+          <Route path="/company/vision-mission" element={<VisionMission />} />
+          <Route path="/company/founder-message" element={<FounderMessage />} />
+          <Route path="/company/our-approach" element={<OurApproach />} />
+          <Route path="/company/pan-india" element={<PanIndiaPresence />} />
+          <Route path="/company/careers" element={<Careers />} />
+          <Route path="/resources/blog" element={<Blog />} />
+          <Route path="/resources/faqs-clients" element={<FAQsClients />} />
+          <Route path="/resources/faqs-partners" element={<FAQsPartners />} />
+          <Route path="/resources/case-studies" element={<CaseStudies />} />
+
+          <Route path="/services/recruitment" element={<RecruitmentServices />} />
+          <Route path="/services/payroll" element={<PayrollServices />} />
+          <Route path="/services/other" element={<OtherHRServices />} />
+
+
+          <Route path="/solutions/hiring" element={<HiringSolutions />} />
+          <Route path="/solutions/workforce" element={<WorkforceSolutions />} />
+          <Route path="/solutions/business-hr" element={<BusinessHRSolutions />} />
+
+          <Route path="/industries" element={<Industries />} />
+          <Route path="/industries/it-software" element={<ITSoftware />} />
+          <Route path="/industries/manufacturing" element={<Manufacturing />} />
+          <Route path="/industries/healthcare" element={<Healthcare />} />
+          <Route path="/industries/retail-ecommerce" element={<RetailEcommerce />} />
+          <Route path="/industries/logistics" element={<Logistics />} />
+          <Route path="/industries/bfsi" element={<BFSI />} />
+          <Route path="/industries/education" element={<Education />} />
+          <Route path="/industries/startups" element={<Startups />} />
+
+          <Route path="/how-it-works" element={<HowItWorks />} />
+          <Route path="/partners" element={<Partners />} />
+
+          <Route path="/contact" element={<ContactUs />} />
+          <Route path="/contact/hire-talent" element={<HireTalent />} />
+          <Route path="/contact/payroll-inquiry" element={<PayrollInquiry />} />
+          <Route path="/contact/partner-inquiry" element={<PartnerInquiry />} />
+          <Route path="/contact/support" element={<Support />} />
         </Routes>
       </main>
 
