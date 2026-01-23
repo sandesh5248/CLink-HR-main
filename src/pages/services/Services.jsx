@@ -77,11 +77,12 @@ const Services = () => {
                         <span className="inline-block py-1 px-3 rounded-full bg-brand-800/50 border border-brand-700 text-brand-200 text-xs font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
                             Services Overview
                         </span>
-                        <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
-                            Comprehensive HR Services <br /><span className="text-brand-400">Built for Scale</span>
+                        <h1 className="text-4xl md:text-7xl font-extrabold text-white mb-8 leading-[1.1] tracking-tight">
+                            Comprehensive HR <br />
+                            <span className="text-accent-500">Built for Scale</span>
                         </h1>
-                        <p className="text-xl text-slate-300 leading-relaxed font-light mb-8">
-                            CLink HR offers a complete range of recruitment, payroll, and workforce support services designed to help organizations hire faster, operate efficiently, and scale without complexity.
+                        <p className="text-xl md:text-2xl text-slate-200 leading-relaxed font-light mb-10 max-w-2xl">
+                            CLink HR offers a complete range of recruitment, payroll, and workforce support services designed to help organizations <span className="text-white font-medium">hire faster and operate efficiently</span>.
                         </p>
                         <p className="text-lg text-slate-300 leading-relaxed font-light mb-8">
                             Our services are built around a simple principle: one accountable partner, structured execution, and predictable outcomes. Whether you are a startup building your first team or an enterprise managing a large, distributed workforce, CLink HR delivers solutions that adapt to your business needs.
@@ -102,13 +103,14 @@ const Services = () => {
             <section className="py-20 bg-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid md:grid-cols-2 gap-16 items-center">
-                        <div>
-                            <h2 className="text-3xl font-bold text-slate-900 mb-6">Our Service Philosophy</h2>
-                            <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-                                We believe HR services should be simple to engage, easy to scale, transparent to manage, and reliable to execute.
+                        <div className="lg:pr-12">
+                            <span className="text-accent-600 font-bold uppercase tracking-widest text-sm mb-4 block">Our DNA</span>
+                            <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-8 leading-tight">Our Service <br /><span className="text-brand-600">Philosophy</span></h2>
+                            <p className="text-xl text-slate-600 mb-8 leading-relaxed font-light">
+                                We believe HR services should be <span className="text-accent-600 font-bold">simple to engage</span>, easy to scale, transparent to manage, and reliable to execute.
                             </p>
-                            <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-                                That’s why our services are delivered through a centralized management framework, supported by technology and a structured delivery ecosystem—ensuring speed, quality, and control.
+                            <p className="text-xl text-slate-600 mb-10 leading-relaxed font-light">
+                                That’s why our services are delivered through a <span className="text-brand-600 font-medium font-bold">centralized management framework</span>, supported by technology and a structured delivery ecosystem.
                             </p>
                             <div className="grid grid-cols-2 gap-6 mt-8">
                                 {[
@@ -117,11 +119,11 @@ const Services = () => {
                                     { label: "Transparent to Manage", icon: Shield },
                                     { label: "Reliable to Execute", icon: Settings }
                                 ].map((item, i) => (
-                                    <div key={i} className="flex items-center gap-3">
-                                        <div className="w-10 h-10 bg-brand-50 rounded-full flex items-center justify-center text-brand-600 shrink-0">
-                                            <item.icon className="w-5 h-5" />
+                                    <div key={i} className="flex items-center gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-100/50 hover:border-accent-200 transition-colors group">
+                                        <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-accent-500 shadow-sm shrink-0 group-hover:bg-accent-600 group-hover:text-white transition-colors">
+                                            <item.icon className="w-6 h-6" />
                                         </div>
-                                        <span className="font-bold text-slate-800 text-sm">{item.label}</span>
+                                        <span className="font-bold text-slate-800 text-sm leading-tight">{item.label}</span>
                                     </div>
                                 ))}
                             </div>

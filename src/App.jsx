@@ -26,6 +26,7 @@ import ExecutiveSearch from './pages/services/recruitment/ExecutiveSearch';
 import PayrollServices from './pages/services/payroll/PayrollServices';
 import ThirdPartyPayroll from './pages/services/payroll/ThirdPartyPayroll';
 import EndToEndPayroll from './pages/services/payroll/EndToEndPayroll';
+import StatutoryCompliance from './pages/services/payroll/StatutoryCompliance';
 
 import OtherHRServices from './pages/services/other/OtherHRServices';
 import HRAuditServices from './pages/services/other/HRAuditServices';
@@ -83,6 +84,7 @@ const App = () => {
           <Route path="/services/payroll" element={<PayrollServices />} />
           <Route path="/services/payroll/third-party-payroll" element={<ThirdPartyPayroll />} />
           <Route path="/services/payroll/end-to-end-payroll" element={<EndToEndPayroll />} />
+          <Route path="/services/payroll/statutory-compliance" element={<StatutoryCompliance />} />
 
           <Route path="/services/other" element={<OtherHRServices />} />
           <Route path="/services/other/hr-audit" element={<HRAuditServices />} />

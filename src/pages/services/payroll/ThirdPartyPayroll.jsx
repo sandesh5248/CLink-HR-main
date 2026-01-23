@@ -36,11 +36,12 @@ const ThirdPartyPayroll = () => {
                         <span className="inline-block py-1 px-3 rounded-full bg-brand-800/50 border border-brand-700 text-brand-200 text-xs font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
                             Payroll Service
                         </span>
-                        <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
-                            Third-Party <span className="text-brand-400">Payroll</span>
+                        <h1 className="text-4xl md:text-7xl font-extrabold text-white mb-8 leading-[1.1] tracking-tight">
+                            Third-Party <br />
+                            <span className="text-accent-500">Payroll Solutions</span>
                         </h1>
-                        <p className="text-xl text-slate-300 leading-relaxed font-light mb-8">
-                            Reliable Third-Party Payroll Solutions with Centralized Control. Manage outsourced workforce efficiently.
+                        <p className="text-xl md:text-2xl text-slate-200 leading-relaxed font-light mb-10 max-w-2xl">
+                            Reliable Third-Party Payroll with <span className="text-white font-medium">Centralized Control</span>. Manage your outsourced workforce efficiently and with zero risk.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4">
                             <Link to="/contact/payroll-inquiry" className="bg-brand-600 text-white px-8 py-4 rounded-full font-bold hover:bg-brand-500 transition-all shadow-lg flex items-center justify-center gap-2">
@@ -55,10 +56,11 @@ const ThirdPartyPayroll = () => {
             <section className="py-20 bg-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid md:grid-cols-2 gap-16 items-center">
-                        <div>
-                            <h2 className="text-3xl font-bold text-slate-900 mb-6">What Is Third-Party Payroll?</h2>
-                            <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-                                A workforce model where employees or contract staff are deployed at your location, but payroll administration is managed externally. CLink HR simplifies this with centralized coordination and compliance.
+                        <div className="lg:pr-12">
+                            <span className="text-accent-600 font-bold uppercase tracking-widest text-sm mb-4 block">Outsourced Management</span>
+                            <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-8 leading-tight">What Is <span className="text-brand-600">Third-Party Payroll?</span></h2>
+                            <p className="text-xl text-slate-600 mb-10 leading-relaxed font-light">
+                                A workforce model where employees or contract staff are deployed at your location, but payroll administration is managed <span className="text-accent-600 font-bold">externally</span>. CLink HR simplifies this with centralized coordination.
                             </p>
                             <div className="grid grid-cols-2 gap-6 mt-8">
                                 {[
@@ -67,11 +69,11 @@ const ThirdPartyPayroll = () => {
                                     { label: "Documentation", icon: FileText },
                                     { label: "Single Accountability", icon: Users }
                                 ].map((item, i) => (
-                                    <div key={i} className="flex items-center gap-3">
-                                        <div className="w-10 h-10 bg-brand-50 rounded-full flex items-center justify-center text-brand-600 shrink-0">
-                                            <item.icon className="w-5 h-5" />
+                                    <div key={i} className="flex items-center gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-100 shadow-sm hover:border-accent-200 transition-colors group">
+                                        <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-accent-500 shadow-sm shrink-0 group-hover:bg-accent-600 group-hover:text-white transition-colors">
+                                            <item.icon className="w-6 h-6" />
                                         </div>
-                                        <span className="font-bold text-slate-800 text-sm">{item.label}</span>
+                                        <span className="font-bold text-slate-800 text-sm leading-tight">{item.label}</span>
                                     </div>
                                 ))}
                             </div>

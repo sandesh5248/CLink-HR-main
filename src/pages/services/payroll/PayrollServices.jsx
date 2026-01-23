@@ -12,17 +12,17 @@ import {
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
-const ServiceCard = ({ title, description, benefits, icon: Icon, id }) => (
+const ServiceCard = ({ title, description, benefits, icon: Icon, id, link }) => (
     <motion.div
         id={id}
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        className="bg-white rounded-3xl p-8 border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-300 group relative overflow-hidden"
+        className="bg-white rounded-3xl p-8 border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-300 group relative overflow-hidden flex flex-col h-full"
     >
         <div className="absolute top-0 right-0 w-32 h-32 bg-brand-50 rounded-bl-[8rem] -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
 
-        <div className="relative z-10">
+        <div className="relative z-10 flex-grow">
             <div className="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-brand-600 shadow-sm mb-6 border border-slate-50">
                 <Icon className="w-7 h-7" strokeWidth={1.5} />
             </div>
@@ -40,9 +40,11 @@ const ServiceCard = ({ title, description, benefits, icon: Icon, id }) => (
                     </li>
                 ))}
             </ul>
+        </div>
 
-            <Link to="/contact/payroll-inquiry" className="inline-flex items-center gap-2 text-brand-600 font-bold hover:text-brand-800 transition-colors">
-                Enquire Now <ArrowRight className="w-4 h-4" />
+        <div className="relative z-10 mt-auto">
+            <Link to={link || "/contact/payroll-inquiry"} className="inline-flex items-center gap-2 text-brand-600 font-bold hover:text-brand-800 transition-colors">
+                Explore Service <ArrowRight className="w-4 h-4" />
             </Link>
         </div>
     </motion.div>
@@ -70,7 +72,7 @@ const PayrollServices = () => {
                         transition={{ duration: 0.8 }}
                         className="max-w-3xl"
                     >
-                        <span className="inline-block py-1 px-3 rounded-full bg-blue-900/50 border border-blue-500/30 text-blue-200 text-xs font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
+                        <span className="inline-block py-1 px-3 rounded-full bg-brand-600/20 border border-brand-500/30 text-brand-300 text-xs font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
                             Operational Excellence
                         </span>
                         <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
@@ -140,6 +142,7 @@ const PayrollServices = () => {
                             description="We support organizations that require payroll management for contract or third-party workforce."
                             benefits={["Salary processing coordination", "Payslip & documentation support", "Workforce data management", "Centralized reporting"]}
                             icon={Users}
+                            link="/services/payroll/third-party-payroll"
                         />
                         <ServiceCard
                             id="compliance"
@@ -147,6 +150,7 @@ const PayrollServices = () => {
                             description="We help organizations stay compliant with applicable workforce regulations and labor laws."
                             benefits={["Statutory compliance (PF/ESIC)", "Process & audit readiness", "Compliance tracking & reporting", "Legal risk mitigation"]}
                             icon={ShieldCheck}
+                            link="/services/payroll/statutory-compliance"
                         />
                         <ServiceCard
                             id="hr-ops"

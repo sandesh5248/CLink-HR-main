@@ -61,10 +61,9 @@ const RecruitmentServices = () => {
                     <img
                         src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&auto=format&fit=crop&w=1469&q=80"
                         alt="Recruitment Strategy"
-                        className="w-full h-full object-cover opacity-80"
+                        className="w-full h-full object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-r from-brand-950 via-brand-950/90 to-black/60 mix-blend-multiply"></div>
-                    <div className="absolute inset-0 bg-black/40"></div>
+                    <div className="absolute inset-0 bg-brand-950/70"></div>
                 </div>
 
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -77,11 +76,12 @@ const RecruitmentServices = () => {
                         <span className="inline-block py-1 px-3 rounded-full bg-brand-800/50 border border-brand-700 text-brand-200 text-xs font-bold tracking-widest uppercase mb-6 backdrop-blur-md">
                             Specialized Recruitment
                         </span>
-                        <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
-                            Scalable Recruitment Services for <span className="text-brand-400">Modern Businesses</span>
+                        <h1 className="text-4xl md:text-7xl font-extrabold text-white mb-8 leading-[1.1] tracking-tight">
+                            Scalable Recruitment <br />
+                            <span className="text-accent-500">for Modern Businesses</span>
                         </h1>
-                        <p className="text-xl text-slate-300 leading-relaxed font-light mb-8">
-                            CLink HR delivers end-to-end recruitment services designed to help organizations hire faster, reduce time-to-fill, and maintain hiring quality—without the limitations of traditional recruitment models.
+                        <p className="text-xl md:text-2xl text-slate-200 leading-relaxed font-light mb-10 max-w-2xl">
+                            CLink HR delivers end-to-end recruitment services designed to help organizations <span className="text-white font-medium">hire faster, reduce time-to-fill,</span> and maintain hiring quality.
                         </p>
                         <p className="text-lg text-slate-300 leading-relaxed font-light mb-8">
                             We manage recruitment with a structured, centrally governed approach, ensuring clear accountability, consistent processes, and predictable outcomes across roles, teams, and locations.
@@ -102,10 +102,11 @@ const RecruitmentServices = () => {
             <section className="py-20 bg-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid md:grid-cols-2 gap-16 items-center">
-                        <div>
-                            <h2 className="text-3xl font-bold text-slate-900 mb-6">Our Recruitment Approach</h2>
-                            <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-                                Hiring today requires speed, reach, and control. Our recruitment services are built to provide all three.
+                        <div className="lg:pr-12">
+                            <span className="text-accent-600 font-bold uppercase tracking-widest text-sm mb-4 block">Strategic Sourcing</span>
+                            <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-8 leading-tight">Our Recruitment <br /><span className="text-brand-600">Approach</span></h2>
+                            <p className="text-xl text-slate-600 mb-10 leading-relaxed font-light">
+                                Hiring today requires <span className="text-accent-600 font-bold">speed, reach, and control</span>. Our recruitment services are built to provide all three through a centralized governance model.
                             </p>
                             <div className="grid grid-cols-2 gap-6 mt-8">
                                 {[
@@ -114,11 +115,11 @@ const RecruitmentServices = () => {
                                     { label: "Defined SLAs & Reporting", icon: Clock },
                                     { label: "Centralized Coordination", icon: Target }
                                 ].map((item, i) => (
-                                    <div key={i} className="flex items-center gap-3">
-                                        <div className="w-10 h-10 bg-brand-50 rounded-full flex items-center justify-center text-brand-600 shrink-0">
-                                            <item.icon className="w-5 h-5" />
+                                    <div key={i} className="flex items-center gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-100/50 hover:border-accent-200 transition-colors">
+                                        <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-accent-500 shadow-sm shrink-0">
+                                            <item.icon className="w-6 h-6" />
                                         </div>
-                                        <span className="font-bold text-slate-800 text-sm">{item.label}</span>
+                                        <span className="font-bold text-slate-800 text-sm leading-tight">{item.label}</span>
                                     </div>
                                 ))}
                             </div>

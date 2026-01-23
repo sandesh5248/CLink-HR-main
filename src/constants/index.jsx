@@ -33,7 +33,7 @@ export const NAVIGATION = [
         children: [
           { label: 'End-to-End Payroll', path: '/services/payroll/end-to-end-payroll' },
           { label: 'Third-Party Payroll', path: '/services/payroll/third-party-payroll' },
-          { label: 'Statutory Compliance', path: '/services/payroll#compliance' },
+          { label: 'Statutory Compliance', path: '/services/payroll/statutory-compliance' },
           { label: 'HR Operations Support', path: '/services/payroll#operations' }
         ]
       },
@@ -145,7 +145,7 @@ export const FOOTER_LINKS = {
   solutions: [
     { label: 'Recruitment Services', path: '/services/recruitment' },
     { label: 'Payroll Services', path: '/services/payroll' },
-    { label: 'Compliance Support', path: '/services/payroll#compliance' },
+    { label: 'Compliance Support', path: '/services/payroll/statutory-compliance' },
     { label: 'HR Advisory', path: '/services/other' }
   ],
   partners: [
