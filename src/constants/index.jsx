@@ -3,22 +3,14 @@ export const NAVIGATION = [
     label: 'Company',
     path: '/company/about',
     children: [
-      {
-        label: 'About Us',
-        path: '/company/about',
-        children: [
-          { label: 'About CLink HR', path: '/company/about' },
-          { label: 'Vision & Mission', path: '/company/vision-mission' },
-          { label: 'Founder’s Message', path: '/company/founder-message' },
-          { label: 'Our Approach', path: '/company/our-approach' },
-          { label: 'Pan-India Presence', path: '/company/pan-india' }
-        ]
-      },
+      { label: 'About Us', path: '/company/about' },
+      { label: 'Vision & Mission', path: '/company/vision-mission' },
+      { label: 'Founder’s Message', path: '/company/founder-message' },
+      { label: 'Our Approach', path: '/company/our-approach' },
+      { label: 'Pan-India Presence', path: '/company/pan-india' },
       { label: 'Careers at CLink HR', path: '/company/careers' },
-      { label: 'Blog / Insights', path: '/resources/blog' },
       { label: 'FAQs – Clients', path: '/resources/faqs-clients' },
-      { label: 'FAQs – Partners', path: '/resources/faqs-partners' },
-      { label: 'Case Studies', path: '/resources/case-studies' }
+      { label: 'FAQs – Partners', path: '/resources/faqs-partners' }
     ]
   },
   {
